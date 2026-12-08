@@ -36,14 +36,14 @@
 \maketitle
 
 \begin{abstract}
-A skew Hadamard difference set in an abelian group $G$ of odd order $v$ is a set $D$ such that $G$ is the disjoint union of $D$, $-D$ and $\{0\}$, and every nonzero element of $G$ is a difference of exactly $(v-3)/4$ ordered pairs of elements of $D$. Paley's construction gives one in every elementary abelian group of order $p^m$ with $p\equiv3\pmod4$ and $m$ odd, and it is conjectured that no other abelian group contains one. We prove the following. First, the only abelian $p$-groups of rank at most four that contain a skew Hadamard difference set are $C_p$ and $C_p^3$. Second, for every $s\ge2$ and every prime $p\equiv3\pmod4$, the group $C_{p^s}^2\times C_p^{2s-1}$ contains none. Third, every abelian group of order $p^7$ that contains one is elementary abelian; $p^7$ is the smallest order at which the conjecture was open. Fourth, criteria in ranks five and six exclude infinitely many further groups, among them $C_{p^s}^3\times C_{p^t}^2$ for every odd $s\ge3$ and $1\le t\le s$; with the known exponent bound they show that an abelian $p$-group of rank at most six and exponent $p^s$, $s\ge2$, that contains one has order $p^{4s-1}$ or $p^{4s+1}$. The proofs express the set's indicator function through Legendre symbols on $G/pG$, with one sign for each cyclic subgroup of the character group, and use the congruences that integrality imposes on these signs. In ranks four to six, Euler's criterion turns the congruences into linear conditions on a polynomial over $\mathbb F_p$ that encodes the signs, and they remove every pair of terms that could make the sum of the squared signs nonzero. For the family, divisibility and Parseval's identity fix the absolute value of the order-$p$ part off a subspace, and a final count yields an integer whose square is $p^{2s-1}$.
+A skew Hadamard difference set in an abelian group $G$ of odd order $v$ is a set $D$ such that $G$ is the disjoint union of $D$, $-D$ and $\{0\}$, and every nonzero element of $G$ is a difference of exactly $(v-3)/4$ ordered pairs of elements of $D$. Paley's construction gives one in every elementary abelian group of order $p^m$ with $p\equiv3\pmod4$ and $m$ odd, and it has been conjectured since at least 1997 that no other abelian group contains one. We prove the following. First, the only abelian $p$-groups of rank at most four that contain a skew Hadamard difference set are $C_p$ and $C_p^3$. Second, for every $s\ge2$ and every prime $p\equiv3\pmod4$, the group $C_{p^s}^2\times C_p^{2s-1}$ contains none. Third, every abelian group of order $p^7$ that contains one is elementary abelian; $p^7$ is the smallest order at which the conjecture was open. Fourth, criteria in ranks five and six exclude infinitely many further groups, among them $C_{p^s}^3\times C_{p^t}^2$ for every odd $s\ge3$ and $1\le t\le s$; with the known exponent bound they show that an abelian $p$-group of rank at most six and exponent $p^s$, $s\ge2$, that contains one has order $p^{4s-1}$ or $p^{4s+1}$. The proofs express the set's indicator function through Legendre symbols on $G/pG$, with one sign for each cyclic subgroup of the character group, and use the congruences that integrality imposes on these signs. In ranks four to six, Euler's criterion turns the congruences into linear conditions on a polynomial over $\mathbb F_p$ that encodes the signs, and they remove every pair of terms that could make the sum of the squared signs nonzero. For the family, divisibility and Parseval's identity fix the absolute value of the order-$p$ part off a subspace, and a final count yields an integer whose square is $p^{2s-1}$.
 \end{abstract}
 
 \section{Introduction}\label{sec:intro}
 
 Let $G$ be a nontrivial abelian group of odd order $v$. A \emph{skew Hadamard difference set} (SHDS) in $G$ is a subset $D\subseteq G$ such that $G$ is the disjoint union of $D$, $-D$ and $\{0\}$, and every nonzero element of $G$ is a difference $d-d'$ of exactly $(v-3)/4$ ordered pairs $(d,d')\in D\times D$. Then $|D|=(v-1)/2$, and $\lambda=(v-3)/4$ is an integer, so $v\equiv3\pmod4$. If $G$ is a $p$-group of order $p^m$, this forces $p\equiv3\pmod4$ and $m$ odd. The \emph{rank} of an abelian $p$-group is its number of cyclic factors, that is, $\dim_{\F_p}G/pG$. We write $C_n$ for the cyclic group of order $n$, so that $C_{p^s}^2\times C_p^{2s-1}$ has rank $2s+1$ and order $p^{4s-1}$.
 
-Paley's construction \cite{paley} takes $D$ to be the set of nonzero squares of the field $\F_q$, $q=p^m\equiv3\pmod4$; it gives an SHDS in the additive group $C_p^m$ for every prime $p\equiv3\pmod4$ and every odd $m$. It is conjectured that these are the only abelian groups that contain an SHDS; see the open-problem statements by Momihara \cite{momihara}, Egan, Kotsireas, London and \'O~Cath\'ain \cite{egan} and Garcia \cite{garcia} discussed in Section~\ref{sec:earlier}. We prove the following cases of this conjecture.
+Paley's construction \cite{paley} takes $D$ to be the set of nonzero squares of the field $\F_q$, $q=p^m\equiv3\pmod4$; it gives an SHDS in the additive group $C_p^m$ for every prime $p\equiv3\pmod4$ and every odd $m$. It has been conjectured since at least 1997 \cite[Conjecture~4.3]{js} that these are the only abelian groups that contain an SHDS; see the open-problem statements by Momihara \cite{momihara}, Egan, Kotsireas, London and \'O~Cath\'ain \cite{egan} and Garcia \cite{garcia} discussed in Section~\ref{sec:earlier}. We prove the following cases of this conjecture.
 
 \subsection{Results}\label{sec:results}
 
@@ -100,11 +100,40 @@ Corollary~\ref{cor:twoorders} uses the exponent bound of Chen, Xiang and Sehgal;
 \item \emph{Rank four leaves one family.} For $r=4$ and $s\ge2$ we need $4s-1\le m\le4s$ with $m$ odd, so $m=4s-1$ and $G\cong C_{p^s}^3\times C_{p^{s-1}}$. What is new in Theorem~\ref{th:rank4} is that none of these groups, $s\ge2$, contains an SHDS.
 \end{itemize}
 
-The groups of Theorem~\ref{th:family}, and all five groups of order $p^{11}$ and exponent $p^3$, also lie exactly on the boundary $m=4s-1$. Theorems~\ref{th:rank5} and~\ref{th:rank6} and Lemma~\ref{lem:A} also apply to groups strictly above it.
+The groups of Theorem~\ref{th:family}, and all five groups of order $p^{11}$ and exponent $p^3$, also lie exactly on the boundary $m=4s-1$. Theorems~\ref{th:rank5} and~\ref{th:rank6} and Lemma~\ref{lem:A} also apply to groups strictly above it. Figure~\ref{fig:status} shows, for orders up to $p^{15}$, which groups the earlier theorems exclude, which the results of this paper exclude in addition, and which remain.
+
+\begin{figure}[t]
+\centering
+\newcommand{\Old}{\ensuremath{\cdot}}
+\newcommand{\New}{\ensuremath{\scriptstyle\blacksquare}}
+\newcommand{\Prp}{\ensuremath{\scriptstyle\square}}
+\newcommand{\Opn}{\ensuremath{\circ}}
+\begin{tabular}{lccccc}
+\toprule
+& \multicolumn{5}{c}{order}\\
+\cmidrule(lr){2-6}
+rank & $p^7$ & $p^9$ & $p^{11}$ & $p^{13}$ & $p^{15}$\\
+\midrule
+at most 3 & \Old & \Old & \Old & \Old & \Old\\
+4 & \New & \Old & \New & \Old & \New\\
+\cmidrule(lr){1-6}
+5 & \New & \Opn & \New\ \Opn & \New\ \Opn & \New\New\New\ \Opn\\
+6 & \Old & \Opn & \New\ \Opn & \Opn\Opn & \New\New\New\New\ \Opn\\
+at least 7 & -- & \Opn & \New\ \Opn\Opn\Opn & $9\times$\Opn & \New\Prp\ $17\times$\Opn\\
+\midrule
+excluded here & 2 & 0 & 4 & 1 & 10\\
+remaining & \textbf{0} & 3 & 5 & 11 & 19\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+{\small \New\ excluded by Theorems~\ref{th:rank4} to~\ref{th:rank6}\qquad \Prp\ excluded by Proposition~\ref{prop:G}\qquad \Opn\ excluded by no result here\par}
+\caption{Non-elementary abelian $p$-groups of order $p^m$, $7\le m\le15$, by rank, for every prime $p\equiv3\pmod4$; each square or circle is one group that the earlier results do not exclude. A dot means that earlier results (the exponent bound of Chen, Xiang and Sehgal and the equal-factor theorem of Camion and Mann) exclude every group of that rank and order; these results also settle the orders $p^3$ and $p^5$. A dash means there is no such group. Rows of rank at most four contain no remaining group (Theorem~\ref{th:rank4}), and the rank-four square recurs at every order $p^{4s-1}$. Corollary~\ref{cor:twoorders} confines the remaining groups of ranks five and six to the orders $p^{4s-1}$ and $p^{4s+1}$ for each exponent $p^s$. The hollow square is $C_{p^2}^7\times C_p$. \texttt{code/status\_map.py} reproduces the counts.}\label{fig:status}
+\end{figure}
 
 \paragraph{Necessary conditions.} Salazar-Lazaro \cite{sl,slthesis} derived necessary conditions for generalized skew Hadamard difference sets, which include the case $p\equiv1\pmod4$, in the groups $C_{p^2}^{2\beta+1}\times C_p$ (Propositions~1.7, 9.1 and 9.2 of \cite{sl}), and left open whether elements of the group ring satisfying them exist \cite[p.~134]{slthesis}. For $\beta=1$ the group is $C_{p^2}^3\times C_p$ of order $p^7$, the case $s=2$ of Theorem~\ref{th:rank4}: for $p\equiv3\pmod4$ it contains no SHDS. We do not address whether his equations have integral solutions, the case $p\equiv1\pmod4$, or $\beta\ge2$.
 
-\paragraph{The problem is open.} Momihara \cite{momihara} states ``Can one find a skew Hadamard difference set in a nonelementary abelian group?'' as Problem~23 and notes that one counterexample would give infinitely many. The survey of Egan, Kotsireas, London and \'O~Cath\'ain \cite{egan} restates it as Problem~14 (``If an abelian group contains a skew Hadamard difference set, must it be elementary abelian?''). Garcia \cite{garcia} writes that the conjecture is that an abelian group admits an SHDS if and only if it is elementary abelian, and remarks that, for $p$-groups, finding exponent bounds similar to that of \cite{cxs} ``seems particularly challenging''.
+\paragraph{The problem is open.} The conjecture is old: Jungnickel and Schmidt \cite[Conjecture~4.3]{js} recorded it in 1997 as ``a longstanding open conjecture''. We have not found where it was first stated. Momihara \cite{momihara} states ``Can one find a skew Hadamard difference set in a nonelementary abelian group?'' as Problem~23 and notes that one counterexample would give infinitely many. The survey of Egan, Kotsireas, London and \'O~Cath\'ain \cite{egan} restates it as Problem~14 (``If an abelian group contains a skew Hadamard difference set, must it be elementary abelian?''). Garcia \cite{garcia} writes that the conjecture is that an abelian group admits an SHDS if and only if it is elementary abelian, and remarks that, for $p$-groups, finding exponent bounds similar to that of \cite{cxs} ``seems particularly challenging''.
 
 \paragraph{The difference set repository.} Gordon's La Jolla Difference Set Repository \cite{gordon} lists difference sets with parameters $(2187,1093,546)$ as open in ten abelian groups of order $3^7$, among them $C_9^3\times C_3$ and $C_9^2\times C_3^3$. By Corollary~\ref{cor:p7} none of the ten contains a \emph{skew} one. The repository entries are for all difference sets with these parameters, so they stay open.
 

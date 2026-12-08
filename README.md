@@ -4,7 +4,7 @@ Jeffery Kline
 
 **Status: release candidate in preparation; not yet released.** No DOI has been assigned. Independent expert review is pending.
 
-A skew Hadamard difference set in an abelian group $G$ of odd order $v$ is a set $D$ of group elements such that $G$ is the disjoint union of $D$, $-D$ and $\lbrace 0\rbrace$, and every nonzero element of $G$ is a difference of exactly $(v-3)/4$ ordered pairs of elements of $D$. Paley's construction gives one in every elementary abelian group of order $p^m$ with $p\equiv 3\pmod 4$ and $m$ odd, and it is conjectured that no other abelian group contains one. We prove the following:
+A skew Hadamard difference set in an abelian group $G$ of odd order $v$ is a set $D$ of group elements such that $G$ is the disjoint union of $D$, $-D$ and $\lbrace 0\rbrace$, and every nonzero element of $G$ is a difference of exactly $(v-3)/4$ ordered pairs of elements of $D$. Paley's construction gives one in every elementary abelian group of order $p^m$ with $p\equiv 3\pmod 4$ and $m$ odd, and it has been conjectured since at least 1997 (Jungnickel and Schmidt, Conjecture 4.3) that no other abelian group contains one. We prove the following:
 
 - the only abelian $p$-groups of rank at most four that contain a skew Hadamard difference set are $C_p$ and $C_p^3$;
 - for every $s\ge 2$ and every prime $p\equiv 3\pmod 4$, the group $C_{p^s}^2\times C_p^{2s-1}$ contains none;
@@ -24,6 +24,34 @@ Paley's sets give skew Hadamard difference sets in every elementary abelian grou
 4. **Ranks five and six (Theorems 3 and 4, Proposition 5.10, Corollary 2).** The polynomial argument gives a sufficient condition in every rank, in terms of the orders $p^{a_1}\ge\dots\ge p^{a_r}$ of the cyclic factors. In rank five it excludes every group with $a_1+a_4\le\alpha-1$, where the order is $p^{2\alpha+1}$; this includes $C_{p^s}^3\times C_{p^t}^2$ for every odd $s\ge3$ and $1\le t\le s$, such as $C_{p^3}^3\times C_p^2$ of order $p^{11}$, $C_{p^3}^3\times C_{p^2}^2$ of order $p^{13}$ and the homocyclic groups $C_{p^s}^5$. In rank six it excludes, for example, $C_{p^2}^5\times C_p$, $C_{p^4}^3\times C_p^3$, $C_{p^4}^2\times C_{p^2}^3\times C_p$, $C_{p^3}^4\times C_{p^2}\times C_p$ and $C_{p^3}^3\times C_{p^2}^3$. Many of these groups lie strictly above the boundary $m=4s-1$. With the exponent bound, it follows that in rank at most six a group of exponent $p^s$, $s\ge2$, that contains a skew Hadamard difference set has order $p^{4s-1}$ or $p^{4s+1}$. Of the five groups of order $p^{11}$ and exponent $p^3$ that the earlier theorems leave, three are settled here; $C_{p^3}^2\times C_{p^2}^2\times C_p$ and $C_{p^3}^2\times C_{p^2}\times C_p^3$ remain open.
 
 The description of the character values by one sign per cyclic subgroup restates known facts in a form suited to the proofs. Proposition 3.5, together with the equal-factor theorem, re-derives the exponent bound, and a short Parseval count re-derives the equal-factor theorem when the second factor has order $p$. For $p=3$ the result for order $p^7$ concerns groups of order 2187. Gordon's La Jolla Difference Set Repository lists $(2187,1093,546)$ difference sets as open in ten abelian groups of order 2187; by Corollary 1 none of them contains a skew one. The repository entries are for all difference sets with these parameters, so they stay open. The search through 7 December 2026 found no earlier statement of Theorems 1 to 4, Proposition 5.10 or Corollaries 1 and 2. [Prior-art search](audit/p1/search-log.md)
+
+## Which groups remain
+
+The first table is Figure 1 of the paper. It counts the non-elementary abelian $p$-groups of order up to $p^{15}$ by rank, for every prime $p\equiv 3\pmod 4$. Each mark is one group that the earlier results (the exponent bound and the equal-factor theorem) do not exclude: ■ is excluded by Theorems 1 to 4, □ by Proposition 5.10, and ○ by no result here. A dot means that the earlier results exclude every group of that rank and order, and a dash means there is no such group. Ranks up to four contain no remaining group (Theorem 1).
+
+| rank | order $p^7$ | $p^9$ | $p^{11}$ | $p^{13}$ | $p^{15}$ |
+|---|:-:|:-:|:-:|:-:|:-:|
+| at most 3 | · | · | · | · | · |
+| 4 | ■ | · | ■ | · | ■ |
+| 5 | ■ | ○ | ■ ○ | ■ ○ | ■■■ ○ |
+| 6 | · | ○ | ■ ○ | ○○ | ■■■■ ○ |
+| at least 7 | – | ○ | ■ ○○○ | 9×○ | ■□ 17×○ |
+| excluded here | 2 | 0 | 4 | 1 | 10 |
+| remaining | **0** | 3 | 5 | 11 | 19 |
+
+The second table covers abelian $p$-groups of rank at most six, by exponent $p^s$ and order $p^m$. In each column, open groups can occur only at the two orders $p^{4s-1}$ and $p^{4s+1}$ (Corollary 2); every larger order is settled.
+
+| order | exponent $p^2$ | exponent $p^3$ | exponent $p^4$ | exponent $p^5$ |
+|---|---|---|---|---|
+| $p^7$ | settled | earlier | earlier | earlier |
+| $p^9$ | 2 open | earlier | earlier | earlier |
+| $p^{11}$ | settled | 2 open | earlier | earlier |
+| $p^{13}$ | – | 3 open | earlier | earlier |
+| $p^{15}$ | – | settled | 2 open | earlier |
+| $p^{17}$ | – | settled | 4 open | earlier |
+| $p^{19}$ | – | – | settled | 3 open |
+
+"Earlier" means that the exponent bound or the equal-factor theorem excludes every such group. "Settled" means that no such group contains a skew Hadamard difference set, by those results and this paper. An "open" cell counts the groups that no result excludes. A dash means there is no such group. `code/status_map.py` reproduces both tables.
 
 ## Earlier work and scope
 
@@ -46,6 +74,7 @@ Chen, Xiang and Sehgal's exponent bound already shows that an abelian $p$-group 
 | Corollary 1, order $p^7$ | Proved on paper from Theorems 1 and 2, Proposition 3.5 and Lemma 4.1 |
 | Corollary 2, two orders per exponent in rank at most six | Proved on paper from Theorems 3 and 4, using the exponent bound of Chen, Xiang and Sehgal |
 | Remarks 5.7 and 5.11 and Section 8, computations at $p=3$ | Exact computation over $\mathbb F_3$ |
+| Figure 1 and the table above, which groups remain | Exact enumeration of the groups against the stated results, including Proposition 5.10 |
 
 Run `make paper` to rebuild the paper and `make verify PY=/path/to/python` (Python 3 with NumPy) to rerun every script in `code/checks.tsv` and compare its output with `evidence/`. AI assisted the derivations, checks and exposition under the author's direction. The checks are process-separated AI reviews, not peer review.
 
