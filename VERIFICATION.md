@@ -17,7 +17,7 @@ The first command runs every script listed in [code/checks.tsv](code/checks.tsv)
 
 The proofs in the paper do not depend on these computations; the first seven check instances at $p=3$, and the last applies the stated hypotheses of Theorems 1 to 4 and Proposition 5.10 to every group.
 
-The second command rebuilds the fourteen-page PDF from TeX with fixed time settings. The build fails on unresolved references, unresolved citations, LaTeX warnings and overfull boxes. A second rebuild on 8 December 2026 produced an identical PDF, SHA-256 `fa4686d2c83321e860987fd9b07dce6f1c3d81d83ec1cbdfa7dfd1103a0d6e7b`. [Paper source](paper/main.tex) · [Compiled paper](paper/main.pdf)
+The second command rebuilds the fourteen-page PDF from TeX with fixed time settings. The build fails on unresolved references, unresolved citations, LaTeX warnings and overfull boxes. A second rebuild on 8 December 2026 produced an identical PDF, SHA-256 `796fb1d758cee492555a17eadfb22805e20c1ba805a36e20e4202cf5fb6208c2`. [Paper source](paper/main.tex) · [Compiled paper](paper/main.pdf)
 
 On 8 December 2026 `make verify` printed `ALL MATCH` for all eight checks.
 

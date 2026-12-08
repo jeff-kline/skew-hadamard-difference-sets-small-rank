@@ -82,6 +82,6 @@ The repository is licensed under GPL-3.0-only.
 
 ## Citation
 
-Jeffery Kline. *Skew Hadamard difference sets in abelian groups of small rank*. Version 0.1.0 (release candidate), 7 December 2026.
+Jeffery Kline. *Skew Hadamard difference sets in abelian groups of small rank*. Version 0.1.0 (release candidate), 8 December 2026.
 
 [Citation metadata](CITATION.cff) · [Corrections and version history](CORRECTIONS.md)
