@@ -22,12 +22,12 @@ abstract: >-
   further groups, among them C_{p^s}^3 x C_{p^t}^2 for every odd s >= 3 and 1 <=
   t <= s; with the known exponent bound they show that an abelian p-group of
   rank at most six and exponent p^s, s >= 2, that contains one has order
-  p^{4s-1} or p^{4s+1}. The proofs express the indicator function through
-  Legendre symbols on G/pG, with one sign for each cyclic subgroup of the
-  character group, and use the congruences that integrality imposes on these
-  signs: in ranks four to six they become linear conditions on a polynomial over
-  F_p, and for the family divisibility and Parseval's identity lead to an
-  integer whose square is p^{2s-1}.
+  p^{4s-1} or p^{4s+1}. The proofs express the function that is 1 on -D, -1 on D
+  and 0 at 0 through Legendre symbols on G/pG, with one sign for each cyclic
+  subgroup of the character group, and use the congruences that integrality
+  imposes on these signs: in ranks four to six they become linear conditions on
+  a polynomial over F_p, and for the family divisibility and Parseval's identity
+  lead to an integer whose square is p^{2s-1}.
 keywords:
   - difference-sets
   - skew-hadamard-difference-sets

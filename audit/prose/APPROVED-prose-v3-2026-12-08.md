@@ -30,3 +30,6 @@ The description of the character values by one sign per cyclic subgroup restates
 
 ## Rendering adjustments in README.md (2026-12-08, no change of meaning)
 GitHub does not typeset inline math whose opening `$` follows a hyphen. In README.md only: "the order-$p$ part" became "the part of order $p$", and "the order-$p^7$ result" became "the result for order $p^7$". The paper abstract keeps the approved wording. Render check after the change: 113 inline math elements for 113 source spans, no stray `$`, no `<pre lang="math">`.
+
+## Amendment approved 2026-12-08 (owner: "approved.")
+Abstract and README introduction: "The proofs express the set's indicator function through Legendre symbols" became "The proofs express the function that is $1$ on $-D$, $-1$ on $D$ and $0$ at $0$ through Legendre symbols". README: "Sums of the indicator over subgroups are integers" became "Sums of this function over subgroups are integers". CITATION.cff abstract changed to match.
