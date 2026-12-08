@@ -44,3 +44,15 @@ Searched: GitHub repos (8 queries, 0 relevant), GitHub code (8 queries; qedavid/
 Coordinator follow-up: read the abstract of "On group codes arising from Paley-type partial difference sets and skew–Hadamard difference sets" (Des. Codes Cryptogr. 2026, doi 10.1007/s10623-026-01846-6, via OpenAlex): group codes and idempotents; no nonexistence result.
 
 Verdicts: statements 1–4 NO-SOURCE-FOUND-IN-SCOPE. Gaps: GitHub/arXiv searches are index searches, not full text; full texts of the 25 CXS citers not read; Hexagon page may be client-rendered; Google Scholar, Semantic Scholar, MathSciNet NOT PERFORMED.
+
+## Pre-public rescan (dispatch 24, Sonnet, medium; 2026-12-08, about 10:45 to 11:15 UTC)
+
+Full report: release-02-prior-art.md. Controls passed for GitHub repository and code search, the arXiv API (after one HTTP 429 retry), Zenodo, OpenAlex and Hexagon; aiXiv passed weakly (fuzzy search).
+
+Searched: watch-list authors by name on arXiv since 2024 (Feng, Xiang, Weng, Y. Q. Chen, Schmidt, Leung, Muzychuk, Momihara, Egan, Ó Catháin, Gordon, Garcia); arXiv topic queries since 2026-11-25 and since 2024; OpenAlex citers of Chen–Xiang–Sehgal since 2024 (three), of Garcia 2606.13536 (none), of Egan et al. 2610.27175 (eight, none on skew difference sets) and of 1405.0045 (Garcia only); Zenodo since 2026-11-01; aiXiv and Hexagon; GitHub code search; Gordon's repository (HEAD still e936aab of 2026-11-12).
+
+New items seen: Feng, Kang and Schmidt, arXiv 2612.09665 (2026-12-06), and Kölsch, arXiv 2612.07668 (2026-12-04), new abelian difference-set families disproving the multiplier conjecture. Consistency control: an SHDS of order $v=p^m$ has $n=(v+1)/4$, coprime to $p$; both families have $\gcd(v,n)>1$ (per the abstracts), so they are not skew Hadamard difference sets and the paper's theorems do not apply to them. No new SHDS in a non-elementary abelian group was found.
+
+Verdicts: statements 1 to 6 NO-SOURCE-FOUND-IN-SCOPE; nothing settles $C_{p^3}^2\times C_{p^2}^2\times C_p$ or $C_{p^3}^2\times C_{p^2}\times C_p^3$. Gaps: index searches only (full texts of the new papers and of the Egan citers not read); Weng and Y. Q. Chen gave no clean author-level negative; Semantic Scholar, Google Scholar, MathSciNet and zbMATH NOT PERFORMED.
+
+The agent flagged that the release repository appeared in its (authenticated) GitHub search. The coordinator checked: visibility PRIVATE, and unauthenticated API and web requests return 404.
