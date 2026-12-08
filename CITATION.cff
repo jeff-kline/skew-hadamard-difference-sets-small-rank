@@ -8,6 +8,15 @@ authors:
     given-names: Jeffery
 license: GPL-3.0-only
 repository-code: "https://github.com/jeff-kline/skew-hadamard-difference-sets-small-rank"
+date-released: 2026-12-08
+doi: "10.5281/zenodo.24973196"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24973196"
+    description: "Version 0.1.0"
+  - type: doi
+    value: "10.5281/zenodo.24973195"
+    description: "All versions"
 abstract: >-
   A skew Hadamard difference set in an abelian group G of odd order v is a set D
   such that G is the disjoint union of D, -D and {0}, and every nonzero element

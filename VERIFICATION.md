@@ -21,4 +21,6 @@ The second command rebuilds the fourteen-page PDF from TeX with fixed time setti
 
 On 8 December 2026 `make verify` printed `ALL MATCH` for all eight checks.
 
-The local candidate used Python 3.9.6 with NumPy 2.0.2, GNU Make 3.81 and pdfTeX 1.40.22 (TeX Live 2021). Another TeX installation may build a PDF that differs in bytes. The [SHA-256 manifest](MANIFEST.sha256) pins every tracked file except itself. After rebuilding from a clean extraction, run `shasum -a 256 -c MANIFEST.sha256` to confirm that the regenerated PDF matches the frozen copy.
+The archived edition used Python 3.9.6 with NumPy 2.0.2, GNU Make 3.81 and pdfTeX 1.40.22 (TeX Live 2021). Another TeX installation may build a PDF that differs in bytes. The [SHA-256 manifest](MANIFEST.sha256) pins every tracked file except itself. After rebuilding from a clean extraction, run `shasum -a 256 -c MANIFEST.sha256` to confirm that the regenerated PDF matches the frozen copy.
+
+The postpublication reading copy adds the version DOI on the title page. Its SHA-256 is `e326b975cffbeb7fcc2d349ce77b25edd2407dc46a0e70e3e9ce19936160a76c`. The archive comparison and its checksums are recorded in the [admission record](ADMISSION.md).

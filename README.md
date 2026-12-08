@@ -2,7 +2,11 @@
 
 Jeffery Kline
 
-**Status: release candidate in preparation; not yet released.** No DOI has been assigned. Independent expert review is pending.
+**Status: version 0.1.0 admitted 2026-12-08.** The archive has been verified. Independent expert review is pending.
+
+[![Version DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24973196.svg)](https://doi.org/10.5281/zenodo.24973196)
+
+[Release v0.1.0](https://github.com/jeff-kline/skew-hadamard-difference-sets-small-rank/releases/tag/v0.1.0) · [All versions](https://doi.org/10.5281/zenodo.24973195) · [Site entry](https://jeff-kline.github.io/#project-skew-hadamard-difference-sets-small-rank)
 
 A skew Hadamard difference set in an abelian group $G$ of odd order $v$ is a set $D$ of group elements such that $G$ is the disjoint union of $D$, $-D$ and $\lbrace 0\rbrace$, and every nonzero element of $G$ is a difference of exactly $(v-3)/4$ ordered pairs of elements of $D$. Paley's construction gives one in every elementary abelian group of order $p^m$ with $p\equiv 3\pmod 4$ and $m$ odd, and it has been conjectured since at least 1997 (Jungnickel and Schmidt, Conjecture 4.3) that no other abelian group contains one. We prove the following:
 
@@ -82,6 +86,4 @@ The repository is licensed under GPL-3.0-only.
 
 ## Citation
 
-Jeffery Kline. *Skew Hadamard difference sets in abelian groups of small rank*. Version 0.1.0 (release candidate), 8 December 2026.
-
-[Citation metadata](CITATION.cff) · [Corrections and version history](CORRECTIONS.md)
+Jeffery Kline, *Skew Hadamard difference sets in abelian groups of small rank*, version 0.1.0, [doi:10.5281/zenodo.24973196](https://doi.org/10.5281/zenodo.24973196). See the [citation metadata](CITATION.cff) and [correction policy](CORRECTIONS.md).

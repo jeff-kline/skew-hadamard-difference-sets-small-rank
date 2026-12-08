@@ -4,4 +4,4 @@ After publication, material changes to a theorem, a proof, a computation or the 
 
 ## Version history
 
-No version has been released yet.
+Version 0.1.0 was released on 8 December 2026. The post-archive update adds the DOI to the reading copy and records admission. [Archived edition](https://doi.org/10.5281/zenodo.24973196)
