@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "Please cite the version DOI of the release you use."
+title: "Skew Hadamard difference sets in abelian groups of small rank"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Kline
+    given-names: Jeffery
+license: GPL-3.0-only
+repository-code: "https://github.com/jeff-kline/skew-hadamard-difference-sets-small-rank"
+abstract: >-
+  A skew Hadamard difference set in an abelian group G of odd order v is a set D
+  such that G is the disjoint union of D, -D and {0}, and every nonzero element
+  of G is a difference of exactly (v-3)/4 ordered pairs of elements of D.
+  Paley's construction gives one in every elementary abelian group of order p^m
+  with p = 3 mod 4 and m odd, and it is conjectured that no other abelian group
+  contains one. The paper proves that the only abelian p-groups of rank at most
+  four that contain one are C_p and C_p^3; that for every s >= 2 and every prime
+  p = 3 mod 4 the group C_{p^s}^2 x C_p^{2s-1} contains none; and that every
+  abelian group of order p^7 that contains one is elementary abelian. Criteria
+  in ranks five and six exclude infinitely many further groups, among them
+  C_{p^s}^3 x C_{p^t}^2 for every odd s >= 3 and 1 <= t <= s; with the known
+  exponent bound they show that an abelian p-group of rank at most six and
+  exponent p^s, s >= 2, that contains one has order p^{4s-1} or p^{4s+1}. The
+  proofs express the indicator function through Legendre symbols on G/pG, with
+  one sign for each cyclic subgroup of the character group, and use the
+  congruences that integrality imposes on these signs: in ranks four to six they
+  become linear conditions on a polynomial over F_p, and for the family
+  divisibility and Parseval's identity lead to an integer whose square is
+  p^{2s-1}.
+keywords:
+  - difference-sets
+  - skew-hadamard-difference-sets
+  - abelian-groups
+  - hadamard-matrices

@@ -1,0 +1,729 @@
+                               Skew Hadamard difference sets
+                               in abelian groups of small rank
+                                                  Jeffery Kline
+
+                         Version 0.1.0 (release candidate), 7 December 2026
+
+                                                     Abstract
+          A skew Hadamard difference set in an abelian group G of odd order v is a set D such that G is the
+      disjoint union of D, −D and {0}, and every nonzero element of G is a difference of exactly (v − 3)/4
+      ordered pairs of elements of D. Paley’s construction gives one in every elementary abelian group of
+      order pm with p ≡ 3 (mod 4) and m odd, and it is conjectured that no other abelian group contains
+      one. We prove three cases of the conjecture. First, the only abelian p-groups of rank at most four that
+      contain a skew Hadamard difference set are Cp and Cp3 . Second, for every s ≥ 2 and every prime p ≡ 3
+      (mod 4), the group Cp2s × Cp2s−1 contains none. Third, every abelian group of order p7 that contains
+      one is elementary abelian; p7 is the smallest order at which the conjecture was open. The proofs write
+      the set’s character values as sums of Legendre symbols on G/pG, with one sign for each cyclic subgroup
+      of the character group, and use the congruences that integrality imposes on these signs. In rank four,
+      Euler’s criterion makes the congruences linear in the signs, viewed as a polynomial over Fp , and they
+      remove every term that could make the sum of the squared signs nonzero. For the family, divisibility and
+      Parseval’s identity fix the signs on every coset of a subspace, and a final count yields an integer whose
+      square is p2s−1 .
+
+
+1     Introduction
+Let G be an abelian group of odd order v. A skew Hadamard difference set (SHDS) in G is a subset D ⊆ G
+such that G is the disjoint union of D, −D and {0}, and every nonzero element of G is a difference d − d′
+of exactly (v − 3)/4 ordered pairs (d, d′ ) ∈ D × D. Then |D| = (v − 1)/2, and λ = (v − 3)/4 is an integer, so
+v ≡ 3 (mod 4). If G is a p-group of order pm , this forces p ≡ 3 (mod 4) and m odd. The rank of an abelian
+p-group is its number of cyclic factors, that is, dimFp G/pG. We write Cn for the cyclic group of order n, so
+that Cp2s × Cp2s−1 has rank 2s + 1 and order p4s−1 .
+     Paley’s construction [10] takes D to be the set of nonzero squares of the field Fq , q = pm ≡ 3 (mod 4); it
+gives an SHDS in the additive group Cpm for every prime p ≡ 3 (mod 4) and every odd m. It is conjectured
+that these are the only abelian groups that contain an SHDS; see the open-problem statements by Momihara
+[9], Egan, Kotsireas, London and Ó Catháin [4] and Garcia [5] discussed in Section 1.2. We prove three cases
+of this conjecture.
+
+1.1    Results
+Theorem 1 (rank at most four). Let p be a prime and let G be an abelian p-group of rank at most four. If
+G contains a skew Hadamard difference set, then G ∼
+                                                  = Cp or G ∼
+                                                            = Cp3 (and p ≡ 3 (mod 4)).
+   Both groups do contain one, by Paley’s construction. Johnsen [8] and Camion and Mann [1] proved that
+an abelian group that contains an SHDS has order pm with p ≡ 3 (mod 4) and m odd, so it is a p-group.
+With that theorem, Theorem 1 holds for all abelian groups: an abelian group of rank at most four that
+contains an SHDS is Cp or Cp3 . The groups left after the Chen–Xiang–Sehgal exponent bound (Section 1.2)
+are Cp3s × Cps−1 with s ≥ 2; Theorem 1 excludes all of them.
+Theorem 2 (a family of rank 2s+1). For every s ≥ 2 and every prime p ≡ 3 (mod 4), the group Cp2s ×Cp2s−1
+contains no skew Hadamard difference set.
+
+
+                                                         1
+   Each of these groups has exponent ps and order pm with m = 4s − 1, which is the smallest order the
+Chen–Xiang–Sehgal bound allows for that exponent.
+
+Theorem 3 (a group of rank five). For every prime p ≡ 3 (mod 4), the group Cp33 × Cp2 contains no skew
+Hadamard difference set.
+
+Corollary 1 (order p7 ). For every prime p, every abelian group of order p7 that contains a skew Hadamard
+difference set is elementary abelian.
+
+    For p ≡ 3 (mod 4) the elementary abelian group Cp7 does contain one, and for other p there is none,
+since p7 ̸≡ 3 (mod 4). Order p7 is the smallest order at which the conjecture was open: the exponent
+bound of Chen, Xiang and Sehgal excludes every exponent ps with s ≥ 2 when m < 4s − 1, and so every
+non-elementary group of order pm with m ≤ 5. At order p7 it leaves the exponent p2 , and there the two
+groups Cp32 × Cp and Cp22 × Cp3 remain; Theorem 1 (with s = 2) and Theorem 2 (with s = 2) settle them.
+Five groups of order p11 and exponent p3 lie on the boundary of the bound and have equal top factors; of
+these Cp33 × Cp2 is covered by Theorem 1, Cp23 × Cp5 by Theorem 2, and Cp33 × Cp2 by Theorem 3. The other
+two, Cp23 × Cp22 × Cp and Cp23 × Cp2 × Cp3 , remain open (Section 8).
+
+1.2    Earlier work and credit
+Existence and order. Paley’s sets [10] give an SHDS in every elementary abelian group of order pm with
+p ≡ 3 (mod 4) and m odd. Johnsen [8] and Camion and Mann [1] showed that every abelian group that
+contains an SHDS has such an order.
+
+The exponent bound. Chen, Xiang and Sehgal [2] proved that if G has order pm and exponent ps with
+s ≥ 2, then m ≥ 4s − 1, and that the two largest cyclic factors of G have equal order. (The full text of [2] was
+not openly accessible at the time of writing; we quote the exponent bound as stated in [7, Theorem 4.4] and
+[3, Theorem 1.1], and the equal-factor statement from [11, Theorem 1.2].) This bound has two consequences
+that we record because they overlap with Theorem 1.
+
+   • Rank at most three already follows. A group of rank r and exponent ps has order at most prs . If s ≥ 2
+     then rs ≥ m ≥ 4s − 1, so r ≥ 4. Hence an abelian p-group of rank at most three that contains an
+     SHDS has exponent p, so it is Cpm with m ≤ 3 odd: Cp or Cp3 . The rank-≤ 3 part of Theorem 1 is
+     therefore due to Chen, Xiang and Sehgal; we reprove it in Section 5.1 from our own lemmas.
+
+   • Rank four leaves one family. For r = 4 and s ≥ 2 we need 4s − 1 ≤ m ≤ 4s with m odd, so m = 4s − 1
+     and G ∼= Cp3s × Cps−1 . What is new in Theorem 1 is that none of these groups, s ≥ 2, contains an
+     SHDS.
+
+   The groups of Theorem 2, and all five groups of order p11 and exponent p3 , also lie exactly on the
+boundary m = 4s − 1.
+
+Necessary conditions. Salazar-Lazaro [11, 12] derived necessary conditions for an SHDS in the groups
+Cp2α+1
+   2   × Cp (his Propositions 1.7, 9.1 and 9.2) and left open whether they can be met [12, p. 134]. For α = 1
+this family begins with Cp32 × Cp of order p7 , which is the case s = 2 of Theorem 1; our result answers his
+question there. We do not address α ≥ 2.
+
+The problem is open. Momihara [9] states “Can one find a skew Hadamard difference set in a nonele-
+mentary abelian group?” as Problem 23 and notes that one counterexample would give infinitely many. The
+survey of Egan, Kotsireas, London and Ó Catháin [4] restates it as Problem 14 (“If an abelian group contains
+a skew Hadamard difference set, must it be elementary abelian?”). Garcia [5] writes that the conjecture is
+that an abelian group admits an SHDS if and only if it is elementary abelian, and remarks that exponent
+bounds for p-groups beyond [2] seem challenging.
+
+
+
+
+                                                       2
+The difference set repository. Gordon’s La Jolla Difference Set Repository [6] lists difference sets with
+parameters (2187, 1093, 546) in C93 × C3 and in C92 × C33 as open; these groups have order 37 . Our theorems
+exclude only skew sets, and the repository entries are for all difference sets with these parameters, so those
+entries stay open.
+
+Novelty. The search for earlier work, which ran through 7 December 2026 and covered arXiv, Zenodo,
+OpenAlex, GitHub and the statements cited above, found no earlier statement of Theorems 1 to 3 or
+Corollary 1. A search cannot show absence. The full texts of [2], [8] and [1] were not openly accessible at
+the time of writing. The survey of Jungnickel and Schmidt [7] records the conjecture as open and states the
+exponent bound; it contains no result on rank. The release repository records the searches.
+
+1.3    Method
+The proofs use the following description of an SHDS, which restates known facts in a form suited to our
+arguments (Section 2). Let G be an abelian p-group of order p2α+1 with an SHDS D, and let f = 1−D − 1D .
+Every nontrivial character χ has fˆ(χ) = εχ pα g for a sign εχ = ±1 and a quadratic Gauss sum g with g 2 = −p,
+and Galois conjugation gives εχu = up εχ . So there is one sign for each cyclic subgroup of the character
+group. Fourier inversion writes f as a combination of Legendre symbols of the characters of order p, which
+live on the quotient G/pG ∼= Frp , plus terms from characters of larger order. Sums of f over subgroups U ≤ G
+are integers, and this gives congruences modulo p on the sums of order-p terms over the characters trivial
+on U (Lemma 3.2). Section 3 turns these congruences and Parseval’s identity into a counting contradiction
+in two cases: no subspace of codimension one or two is allowed, and one of codimension three forces all the
+sums to be ±p. This already gives the bound a1+ a2 ≤ α + 1 on the two largest cyclic factors.
+    For Theorem 1 we use Euler’s criterion pt ≡ t(p−1)/2 (mod p) to turn the congruences into linear
+equations in the signs, viewed as a polynomial over Fp in the coordinates of the character group (Section 5).
+They kill every monomial of high degree, and then the sum of the squared signs, which equals pr − 1 ≡ −1
+(mod p), has no monomial that can contribute to it. For Theorem 2, Parseval’s identity, divisibility and a
+count of orbits under multiplication by 1 + pZ force the order-p sum to equal ±ps off a subspace, and a final
+count gives an integer whose square is p2s−1 (Section 6). Section 7 assembles Corollary 1, Section 8 lists
+what remains, and the Role of AI section describes the use of AI.
+
+
+2     The sign model
+Throughout, p ≡ 3 (mod 4) is a prime, G is an abelian p-group of order p2α+1 (α ≥ 0) and exponent ps , and
+                           u                                    0
+                                                                  
+D is an SHDS in G. Write p for the Legendre symbol, with p = 0, and d = (p − 1)/2. Fix a primitive
+                                           s−j                                  j−1
+ps -th root of unity ζ and put ζpj = ζ p         and ζp = ζp1 , so that ζppj          = ζp . Let
+                                                             X           a
+                                                                    a
+                                                      g=            p    ζp .
+                                                             a∈Fp
+
+                         −1                           −1
+                                                        
+Since p ≡ 3 (mod 4), p = −1 and g 2 = p p = −p. For u prime to p the automorphism σu of Q(ζ)
+with σu (ζ) = ζ u satisfies σu (g) = up g.
+                                       
+                                           P
+    For a character χ of G put ĥ(χ) = x h(x)χ(x). Let f = 1−D − 1D , so f (0) = 0 and f (x) = ±1 for
+x ̸= 0. The group Ĝ of characters acts through χ 7→ χu .
+
+Proposition 2.1 (sign model). There are signs εχ ∈ {±1} for the nontrivial characters χ of G, and fˆ(1) = 0,
+with the following properties.
+
+ (a) fˆ(χ) = εχ pα g for χ ̸= 1.
+
+ (b) εχu = up εχ for every integer u prime to p.
+              
+
+
+ (c) f (ux) = up f (x) for every integer u prime to p and every x ∈ G.
+                 
+
+
+
+
+                                                               3
+                                            j
+                         C ≤ Ĝ ofb order p with generator χ, and x ∈ G, define κC (x) = 0 if χ(x) ∈
+ (d) For a cyclic subgroup
+                      b
+                                                                                                    / µp ,
+     and κC (x) = εχ p if χ(x) = ζp . This does not depend on the generator, and
+                                            s
+                                            X                                       X
+                               pα f (x) =         pj−1 Σj (x),       Σj (x) =               κC (x) ∈ Z.
+                                            j=1                                    |C|=pj
+
+                                                                               ⊥
+                                                  P
+ (e) For a subgroup U ≤ G put πU f (x) =             u∈U f (x + u) and U           = {χ : χ|U = 1}. Then
+                                                                     X
+                                            pα πU f (x) = |U |             pjC −1 κC (x),
+                                                                   C≤U ⊥
+
+      where the sum is over the cyclic subgroups C of Ĝ contained in U ⊥ , and |C| = pjC .
+
+Proof. (a) Let χ ̸= 1. Summing χ over G = D ⊔ (−D) ⊔ {0} gives 1 + D̂(χ) + D̂(χ) = 0. The difference
+set property in the group ring is DD(−1) = k + λ(G − 1) with k = (v − 1)/2 and λ = (v − 3)/4, so
+                                                                                                         √
+|D̂(χ)|2 = k − λ = (v + 1)/4. Write D̂(χ) = − 21 + it with t real. Then 14 + t2 = (v + 1)/4, so t = ± v/2 and
+                                      √                                  √               √
+fˆ(χ) = D̂(χ) − D̂(χ) = −2it = ∓i v. Since v = p2α+1 , this is ±pα i p, and g = ±i p. Hence fˆ(χ) = εχ pα g
+with εχ = ±1. For the trivial character fˆ(1) = |−D| − |D| = 0.
+    (b) As f is integer valued, σu (fˆ(χ)) = fˆ(χu ). By (a), σu (εχ pα g) = up εχ pα g, and pα g ̸= 0.
+                                                                               
+                           −1       −1 
+           (u ·)(χ) = fˆ(χu ) = up fˆ(χ) = up fˆ(χ) for every χ (using (b) for χ ̸= 1), so the functions f (u ·)
+                                                 
+    (c) f\
+and up f have the same Fourier transform.
+         
+                                    j                    u               j ∗
+    (d) Let C = ⟨χ⟩    have order p and replace χ by χ for ub ∈ (Z/p ) . Then b becomes ub −1      when χ(x) ∈ µp
+                    u
+                                                                                                      P ˆ
+and ε becomes p ε, so κC is well defined. Write χ(x) = ζpj . Fourier inversion is f (x) = v             χ f (χ)χ(x),
+and the generators of C contribute                     X         −ub
+                                            εχ pα g           u
+                                                              p ζ pj .
+                                                        u∈(Z/pj )∗
+
+Write u = u0 + pt with 1 ≤ u0 ≤ p − 1 and t ∈ Z/pj−1 . The sum over t of ζp−ptb   j    is pj−1 if pj−1 | b and 0
+                                          −u0 b′                         −b′        b′
+                   j−1 ′         −u0 b                P u0  −u0 b′                   
+otherwise. If b = p b , then ζpj       = ζp      , and u0 p ζp      = p g = − p g. So the generators of
+                              ′
+C contribute −g 2 εχ pα+j−1 bp = pα+j κC (x) when χ(x) ∈ µp , and 0 otherwise. Dividing by v = p2α+1 and
+multiplying by pα gives (d). Each Σj (x) is an integer, because the κC (x) are.
+    (e) Since u∈U χ(u) = |U | [χ ∈ U ⊥ ], we get πU f (x) = |Uv | χ∈U ⊥ fˆ(χ)χ(x). The subgroup U ⊥ contains
+             P                                                   P
+
+either all generators of a cyclic C or none, so the computation in (d) applies cyclic subgroup by cyclic
+subgroup.
+
+The order-p part. Put Ḡ = G/pG ∼       = Frp , where r is the rank, and let Ḡ∗ = Hom(Ḡ, Fp ). A character of
+order p is trivial on pG, so the characters of order dividing p are χa (x) = ζpa·x̄ for a ∈ Ḡ∗ . For a ̸= 0 set
+ε(a) = εχa and ε(0) = 0. By (b), ε(ta) = pt ε(a) for t ∈ F∗p . For x̄ ∈ Ḡ and a ̸= 0 put λa (x̄) = a·x̄p . The
+                                                              ∗                          ∗
+product ε(a)λa (x̄) = ε(a) a·x̄
+                                
+                            p     depends only  on the line F p a. For  a subspace W ≤ Ḡ  let P(W ) be its set of
+lines and                                           X
+                                                            ε(a) a·x̄
+                                                                      
+                                       SW (x̄) =                   p    ∈ Z.
+                                                      F∗
+                                                       p a∈P(W )
+
+
+Then SḠ∗ (x̄) = Σ1 (x) for every lift x of x̄. For V ≤ Ḡ, V ⊥ ≤ Ḡ∗ is its annihilator.
+
+
+3     Weights, lifts and the first counting lemmas
+             Lr
+Write G = i=1 Cpai with a1 ≥ · · · ≥ ar ≥ 1, with generators ei , and let ēi be their images in Ḡ, which
+we use as coordinates on Ḡ = Frp and (dually) on Ḡ∗ . Then 2α + 1 =       ai and the exponent is pa1 . Let
+                                                                         P
+
+Tk = span{ēi : ai ≤ k}, so 0 = T0 ⊆ T1 ⊆ · · · ⊆ Ta1 = Ḡ. The level of a nonzero v ∈ Ḡ is the least k with
+v ∈ Tk ; the level of 0 is 0. For a subspace V ≤ Ḡ define its weight
+                                                      a1
+                                                      X                       
+                                        w(V ) =             dim V /(V ∩ Tk−1 ) .
+                                                      k=1
+
+
+                                                               4
+Each summand is the dimension of the image of V in Ḡ/Tk−1 , so w is monotone under inclusion. If
+                                                                                    P
+v1 , . . . , vc ∈ Ḡ have levels ℓ1 , . . . , ℓc , then w(span(v1 , . . . , vc )) ≤   ℓj : the k-th summand is at most the
+                                                                                              P
+number of j with vj ∈     / Tk−1 , that is, with ℓj ≥ k, and summing over k gives                ℓj .
+
+Lemma 3.1 (lifts). For every subspace V ≤ Ḡ there is a subgroup U ≤ G with |U | ≤ pw(V ) whose image in
+Ḡ is V . For such U , a character of order p is trivial on U if and only if it lies in V ⊥ .
+
+Proof. Choose a basis v1 , . . . , vc of V adapted to the flag V ∩ T0 ⊆ V ∩ T1 ⊆ · · · , that is, each V ∩ Tk is
+                                        P
+spanned by some of the vj . Then j level(vj ) = w(V ), because the number of basis vectors of level ≥ k
+                                                       P                                               P
+is dim V /(V ∩ Tk−1 ). If vj has level ℓ, write vj = i:ai ≤ℓ ci ēi with 0 ≤ ci < p and put xj =         ci ei ; then
+                                                                                       P
+  ℓ                                                                                      ℓj     w(V )
+p xj = 0 and xj maps to vj . The subgroup U = ⟨x1 , . . . , xc ⟩ has order at most p        =p        and image V .
+A character of order p factors through Ḡ, so it is trivial on U if and only if it is trivial on the image V .
+
+Lemma 3.2 (divisibility). Let V ≤ Ḡ with w(V ) ≤ α − 1. Then SV ⊥ (x̄) ≡ 0 (mod p) for every x̄ ∈ Ḡ. This
+                                                      P
+holds in particular if V = span(v1 , . . . , vc ) with j level(vj ) ≤ α − 1.
+
+Proof. Take U as in Lemma 3.1 and a lift x of x̄. By Proposition 2.1(e), with the cyclic subgroups of order
+p in U ⊥ being the lines of V ⊥ ,
+                                                         X             X
+                 pα πU f (x) = |U | SV ⊥ (x̄) + p N ,        pj−2
+                                                   
+                                                      N=                       κC (x) ∈ Z.
+                                                                        j≥2       |C|=pj , C≤U ⊥
+
+
+With |U | = pu , u ≤ α − 1, we get SV ⊥ (x̄) + pN = pα−u πU f (x) ≡ 0 (mod p), because πU f (x) ∈ Z and
+α − u ≥ 1.
+
+Lemma 3.3 (Parseval). Let k ≥ 1.
+                                                                                     a(x)  a′ (x)                   a(x) 2
+ (a) If a, a′ are non-proportional linear forms on Fkp , then
+                                                                              P                                   P
+                                                                              x∈Fk
+                                                                                 p    p        p       = 0, and   x    p        =
+       k−1
+      p      (p − 1).
+
+ (b) Let W ≤ Ḡ∗ have dimension k. Then                             2
+                                                                        = (pk − 1)pr−1 , for every choice of signs.
+                                                   P
+                                                    x̄∈Ḡ SW (x̄)
+
+Proof. (a) The pair (a(x), a′ (x)) is uniform on F2p , each value taken pk−2 times, so the first sum is
+      P t 2
+pk−2    t p    = 0. The second is the number of x with a(x) ̸= 0. (b) Expand the square. By (a) on Ḡ ∼    = Frp
+the cross terms vanish, and each of the (pk − 1)/(p − 1) lines contributes ε2 pr−1 (p − 1) = pr−1 (p − 1).
+
+Lemma 3.4 (small codimension). Let V ≤ Ḡ have codimension k and w(V ) ≤ α − 1. Then k ≥ 3. If k = 3,
+then SV ⊥ (x̄) = 0 for x̄ ∈ V and SV ⊥ (x̄) = ±p for x̄ ∈
+                                                        / V.
+
+Proof. Put W = V ⊥ , of dimension k. For x̄ ∈ V every term vanishes. For x̄ ∈        / V , evaluation at x̄ is a
+nonzero linear form on W , and the lines of W on which it vanishes form P of a hyperplane. So exactly
+(pk − pk−1 )/(p − 1) = pk−1 terms of SW (x̄) are ±1 and the others are 0. Since pk−1 is odd, SW (x̄) is odd,
+and it is divisible by p by Lemma 3.2; hence |SW (x̄)| ≥ p at the pr − pr−k points x̄ ∈
+                                                                                      / V . Lemma 3.3(b) gives
+                                         X
+                          (pk − 1)pr−1 =    SW2
+                                                 ≥ p2 (pr − pr−k ) = pr−k+2 (pk − 1).
+                                              x̄
+
+This forces r − 1 ≥ r − k + 2, that is, k ≥ 3, and for k = 3 it is an equality, so |SW (x̄)| = p at every x̄ ∈
+                                                                                                             / V.
+
+Proposition 3.5 (the two largest factors). Suppose α ≥ 1. Then G has rank at least 2, and a1 + a2 ≤ α + 1.
+
+Proof. If r = 1, take V = 0: it has codimension 1 and weight 0 ≤ α − 1, contradicting Lemma 3.4. So r ≥ 2.
+Let V = span(ē3 , . . . , ēr ), of codimension 2 (and V = 0 if r = 2). It has weight at most a3 + · · · + ar . By
+                                                                 P
+Lemma 3.4 this weight is at least α, so a1 + a2 = 2α + 1 − i≥3 ai ≤ α + 1.
+
+Remark 3.6. If the two largest factors are known to be equal, a1 = a2 = s, Proposition 3.5 reads 2s ≤ α + 1,
+that is, m = 2α + 1 ≥ 4s − 1, the bound of Chen, Xiang and Sehgal. We have not compared the argument
+with the original proof.
+
+
+                                                            5
+4     A Parseval lemma for Cpa × Cpr
+Lemma 4.1. Let p ≡ 3 (mod 4), a ≥ 2 and r ≥ 1. The group Cpa × Cpr contains no skew Hadamard
+difference set.
+   [review: Coordinator inference; audit must check. The argument is a generalisation of the exponent-p2
+argument for C9 × C3r to all a ≥ 2 and all p ≡ 3 (mod 4); it re-derives, when the second factor has order p, the
+equal-factor theorem of Chen, Xiang and Sehgal.]
+
+Proof. Suppose D is an SHDS in G = Cpa × Cpr of order pa+r = p2α+1 , and use the notation of Section 2,
+with e1 the generator of Cpa . Then Ḡ = Fr+1p , and a + r = 2α + 1 with a ≥ 2 gives 2α ≥ r + 1.
+     Let x ∈ G have first coordinate x1 prime to p, and let χ be a character of order at least p2 . Since the
+other generators have order p, χ(ei )p = 1 for i ≥ 2, so χ has order pj ≥ p2 only if χ(e1 ) has order pj . Now
+px = px1 e1 , so χ(x)p = χ(px) = χ(e1 )px1 , which has order pj−1 ≥ p because p ∤ x1 . Hence χ(x) ∈       / µp ,
+κC (x) = 0 for every cyclic C of order ≥ p2 , and Proposition 2.1(d) gives pα f (x) = Σ1 (x) = SḠ∗ (x̄). As
+f (x) = ±1, |SḠ∗ (x̄)| = pα at the (p − 1)pr points x̄ ∈ Fr+1
+                                                           p   with x̄1 ̸= 0. By Lemma 3.3(b) with k = r + 1,
+               2     r+1      r
+P
+   x̄ SḠ∗ (x̄) = (p     − 1)p . Therefore
+
+                        (pr+1 − 1)pr ≥ (p − 1)pr · p2α ≥ (p − 1)pr · pr+1 ≥ 2p2r+1 .
+
+But the left side is less than p2r+1 . This is a contradiction.
+
+
+5     The polynomial method and Theorems 1 and 3
+Fix the coordinates ēi , so that Ḡ = Frp and Ḡ∗ = Frp with the dot product as pairing; we write y for a point
+of Ḡ∗ . Let d = (p − 1)/2 and recall d is odd and 2d = p − 1. Regard ε : Ḡ∗ = Frp → Fp (reducing ±1 modulo
+p) as a function, and let e ce y e be its reduced polynomial, with every exponent ei ≤ p − 1 = 2d. For m ≥ 0
+                           P
+                                                                       P
+let Em be the homogeneous part of degree m, and write |e| = ei and 1 = (1, . . . , 1).
+Lemma 5.1 (Euler). Let V ≤ Ḡ with w(V ) ≤ α − 1, and W = V ⊥ . Then y∈W ε(y) y β = 0 in Fp for
+                                                                                       P
+
+every β ∈ Zr≥0 with |β| = d.
+Proof. Each line of W has p − 1 nonzero points, all giving the same term of SW , so y∈W ε(y) y·x̄
+                                                                                               P                
+                                                                                                              p   =
+(p−1)SW (x̄) ≡ −SW (x̄) ≡ 0 (mod p) by Lemma 3.2. By Euler’s criterion pt ≡ td , so y∈W ε(y)(y · x̄)d = 0
+                                                                                            P
+                                                                                d! β β
+for every x̄ ∈ Frp (both sides vanish at y · x̄ = 0). Expand (y · x̄)d = |β|=d β!
+                                                                          P
+                                                                                  y x̄ . The result is a polynomial
+                                                                     r
+in x̄ with every exponent at most d < p that vanishes on Fp , so all its coefficients vanish; d!/β! is a unit
+modulo p.
+                                                                            P
+Lemma 5.2 (degrees). Em = 0 unless m ≡ d (mod 2d). Hence ε = Em with m ∈ {d, 3d, . . . , (2r − 1)d}.
+                                                                P |e| e
+Proof. For t ∈ F∗p , ε(ty) = td ε(y) because pt = td . Both
+                                                                               P d e
+                                                                     ce t y and    ce t y are reduced polynomials
+representing the same function, so ce (t − t ) = 0 for all t. Taking t a generator of F∗p gives ce = 0 unless
+                                           |e|     d
+
+|e| ≡ d (mod p − 1). Also |e| ≤ 2dr.
+
+Lemma 5.3 (summation). For γ ∈ Zr≥0 , y∈Fr y γ = (−1)r if every γi is a positive multiple of p − 1, and
+                                                P
+                                                      p
+0 otherwise. Hence a polynomial in y of total degree less than 2dr sums to 0 over Frp , and one of degree at
+most 2dr sums to (−1)r times the coefficient of y 2d1 .
+Proof. The sum factors over coordinates, and t∈Fp tk equals −1 if k > 0 and (p − 1) | k, and 0 otherwise
+                                                     P
+
+(for k = 0 it is p = 0). A monomial of degree < 2dr has an exponent that is 0 or not a positive multiple of
+2d; in degree exactly 2dr only y 2d1 has all exponents positive multiples of 2d.
+
+Lemma 5.4 (kill lemma). Let c ≥ 0 and let I1 , . . . , Ic ⊆ {1, . . . , r} be index sets, Xj = span{ēi : i ∈ Ij }.
+Assume that w(span(v1 , . . . , vc )) ≤ α − 1 for all vj ∈ Xj . Put M = (2r − 1 − 2c)d and assume Em = 0 for
+all m > M . Then ce = 0 for every e ≤ 2d1 with |e| = M for which
+
+              2d1 − e = β + γ1 + · · · + γc   with β, γj ∈ Zr≥0 , |β| = d, supp γj ⊆ Ij , |γj | = 2d.
+
+
+                                                        6
+Proof. Let vj ∈ Xj , V = span(vj ), W = V ⊥ = {y : vj · y = 0 ∀j}. By Fermat, 1W (y) = j 1 − (vj · y)2d
+                                                                                        Q               
+
+as functions on Frp , also when the vj are dependent. By Lemma 5.1 for any β with |β| = d,
+                                X             XY                      X
+                            0=      ε(y)y β =         1 − (vj · y)2d     Em (y)y β .
+                               y∈W            y∈Frp j                 m≤M
+
+Expand. A term built from Em and a set J of factors has degree m + d + 2d|J| ≤ M + d + 2dc = 2dr, with
+equality only for m = M and J = {1, . . . , c}. By Lemma 5.3 only that term survives, and
+                                           Yc              X Y (2d)! γ
+                      0 = y 2d1 EM (y) y β    (vj · y)2d =
+                              
+                                                                      vj j c 2d1−β−Pj γj ,
+                                           j=1               j
+                                                                γ j !
+                                                            (γj )
+
+the sum over γj ≥ 0, |γj | = 2d, supp γj ⊆ Ij (we put ce = 0 if some entry of e is negative). Regard the right
+side as a polynomial in the coordinates vj,i , i ∈ Ij . Each exponent is at most 2d = p − 1, so it is a reduced
+                                         Q
+polynomial; it vanishes on all of j Xj , hence all its coefficients vanish. Distinct tuples (γj ) give distinct
+monomials, and the multinomial coefficients are units modulo p since 2d < p. So c2d1−β−P γj = 0 for every
+admissible (β, γj ).
+Lemma 5.5 (top coefficient). y∈Frp ε(y)2 = −1 in Fp . Consequently, ε cannot satisfy either of the following.
+                                    P
+        P                                          P
+(i) ε = m≤m0 Em with 2m0 < 2dr. (ii) ε = m≤m0 Em with 2m0 = 2dr, and there are no exponent vectors
+e, e′ with ce ̸= 0 ̸= ce′ , |e| = |e′ | = m0 and e + e′ = 2d1.
+                                                                                                    ′
+Proof. ε(y)2 = 1 for y ̸= 0 and 0 at 0, so the sum is pr − 1 ≡ −1. Writing ε2 =         ce ce′ y e+e and applying
+                                                                                     P
+
+Lemma 5.3, the sum equals (−1)r times the sum of ce ce′ over pairs with every entry of e + e′ a positive
+multiple of 2d. Such a pair has |e + e′ | ≥ 2dr. In case (i) there are no such pairs, so the sum is 0 ̸= −1. In
+case (ii) a pair has |e| = |e′ | = m0 and |e + e′ | = 2dr with every entry ≥ 2d, which forces e + e′ = 2d1; if no
+such pair has both coefficients nonzero, the sum is again 0 ̸= −1.
+
+5.1    Proof of Theorem 1
+Let G be an abelian p-group of rank r ≤ 4 with an SHDS. Then p ≡ 3 (mod 4) and |G| = p2α+1 . If α = 0
+then G = Cp . Suppose α ≥ 1, so that Proposition 3.5 applies.
+    Rank 1, 2, 3. Rank 1 is excluded by Proposition 3.5, and so is rank 2, since then a1 + a2 = 2α + 1 > α + 1.
+If r = 3, then a3 = 2α+1−a1 −a2 ≥ α, so a1 ≥ a2 ≥ a3 ≥ α and a1 +a2 ≥ 2α. Together with a1 +a2 ≤ α+1
+this gives α ≤ 1, so α = 1, a1 + a2 ≤ 2, and G ∼
+                                               = Cp3 .
+    Rank 4, a2 = 1. Then a3 = a4 = 1 and a1 = 2α − 2, and Proposition 3.5 gives 2α − 1 ≤ α + 1, so α ≤ 2.
+Since a1 ≥ 1 we have α ≥ 2, so α = 2 and G ∼ = Cp2 × Cp3 , which Lemma 4.1 excludes.
+    Rank 4, a2 ≥ 2. Proposition 3.5 gives a1 ≤ α + 1 − a2 ≤ α − 1. Every v ∈ Ḡ has level at most a1 ≤ α − 1,
+so every subspace of the form span(v) (and V = 0) has weight at most α − 1 and Lemma 5.1 applies to it.
+Now r = 4, 2dr = 8d.
+   • c = 0, M = 7d. The hypothesis on Em , m > 7d, holds by Lemma 5.2. If |e| = 7d and e ≤ 2d1, then
+     β = 2d1 − e has |β| = d. So E7d = 0.
+   • c = 1, I1 = {1, 2, 3, 4}, M = 5d. If |e| = 5d, e ≤ 2d1, then ζ = 2d1 − e has |ζ| = 3d and splits as β + γ1
+     with |β| = d and |γ1 | = 2d. So E5d = 0.
+Hence ε = Ed + E3d , m0 = 3d, and 2m0 = 6d < 8d. This is case (i) of Lemma 5.5, a contradiction. This
+proves Theorem 1.
+Remark 5.6. The proof uses only the subspaces 0 and the lines of Ḡ. These are the only allowed subspaces
+whenever a1 ≤ α − 1: a 2-dimensional V contains two independent vectors, and the level of the smaller is at
+least a4 and that of the larger at least a3 (the number of coordinates available at level ≤ k is #{i : ai ≤ k}),
+so w(V ) ≥ a3 + a4 = 2α + 1 − (a1 + a2 ) ≥ α by Proposition 3.5. So every rank-four group not already
+excluded produces the same system of congruences, the one used above, regardless of the exponents.
+Remark 5.7. The method gives no contradiction for elementary abelian groups, as it must, since Paley’s sets
+exist there. As a check, for C33 and C35 the solution space over F3 of the congruences of Lemma 3.2 is not
+totally isotropic; the computation is in the release repository.
+
+
+                                                        7
+5.2    A rank-five criterion and Theorem 3
+Proposition 5.8 (rank five). Let p ≡ 3 (mod 4) and let G be an abelian p-group of rank 5 and order p2α+1
+with exponent pa1 . If a1 + a4 ≤ α − 1, then G contains no skew Hadamard difference set.
+
+Proof. Suppose G has an SHDS, and use the notation above with r = 5, 2dr = 10d. Let I = {4, 5},
+XI = span(ē4 , ē5 ); every vector in XI has level at most a4 , and every vector in Ḡ has level at most a1 . Since
+a1 + a4 ≤ α − 1, the weight of span(v) with v ∈ Ḡ is at most a1 ≤ α − 1, and that of span(l, v) with l ∈ XI ,
+v ∈ Ḡ is at most a4 + a1 ≤ α − 1.
+
+    • c = 0, M = 9d: E9d = 0 as in Section 5.1.
+
+    • c = 1, I1 = {1, . . . , 5}, M = 7d: |2d1 − e| = 3d, so E7d = 0.
+
+    • c = 2, I1 = I, I2 = {1, . . . , 5}, M = 5d. For |e| = 5d put ζ = 2d1 − e, |ζ| = 5d. A decomposition
+      ζ = β + γ1 + γ2 as in Lemma 5.4 exists if and only if ζ4 + ζ5 ≥ 2d (take γ1 ≤ ζ supported on {4, 5} with
+      |γ1 | = 2d, then split the remaining 3d arbitrarily). So ce = 0 whenever ζ4 + ζ5 ≥ 2d, that is, whenever
+      e4 + e5 ≤ 2d. Hence E5d is supported on exponent vectors with e4 + e5 > 2d.
+
+So ε = Ed + E3d + E5d , m0 = 5d, 2m0 = 10d = 2dr. If e, e′ are in the support of E5d with e + e′ = 2d1, then
+(e + e′ )4 + (e + e′ )5 = 4d, while e4 + e5 > 2d and e′4 + e′5 > 2d give more than 4d. So no such pair exists.
+This is case (ii) of Lemma 5.5, a contradiction.
+
+Proof of Theorem 3. G = Cp33 × Cp2 has order p11 , so α = 5, and a = (3, 3, 3, 1, 1) gives a1 + a4 = 4 = α − 1.
+Apply Proposition 5.8.
+
+
+6     The family Cp2s × Cp2s−1
+Let s ≥ 2, G = Cp2s × Cp2s−1 , with e1 , e2 generating the two factors of order ps . Then r = 2s + 1, and with
+n = 2s − 1 we have |G| = p4s−1 = p2α+1 with α = 2s − 1 = n. Suppose G contains an SHDS D. Write
+L = span(ē3 , . . . , ēr ) ≤ Ḡ for the image of Cpn ; dim L = n. Put Σ = Σ1 = SḠ∗ , a function on Ḡ, and
+Nk = (pk − 1)/(p − 1).
+    We use a pure counting identity.
+
+Lemma 6.1 (coset identity). Let u : Fnp → Z and T = x u(x). For each hyperplane Q of Fnp let c0 , . . . , cp−1
+                                                             P
+
+be the sums of u over the p cosets of Q. Then
+                                           X                 X X             
+                                        pn    u(x)2 = T 2 +     p    c2j − T 2 .
+                                        x                    Q     j
+
+
+Proof. Apply Parseval, pn |u|2 = ψ |û(ψ)|2 over the characters ψ of Fnp . The trivial character gives T 2 .
+                              P        P
+
+A nontrivial character has a hyperplane kernel Q, and for each Q there are p − 1 of them, ψ = ω kϕQ with
+k = 1, . . . , p − 1, where ϕQ has kernel Q and ω = ζp ; û(ψ) = j cj ω kj (indexing cosets by the value of ϕQ ).
+                                                                P
+                           Pp−1 P
+Parseval on Z/p gives k=0 | j cj ω kj |2 = p j c2j , and the term k = 0 is T 2 .
+                                                P
+
+
+Step 1: hyperplanes of L. Let Q be a hyperplane of L, so dim Q = n − 1 and Q has codimension 3 in
+Ḡ. Lifting Q into the factor Cpn gives a subgroup U ≤ Cpn of order pn−1 = pα−1 with image Q. Every vector
+of L has level 1, so w(Q) = n − 1 = α − 1, and Lemma 3.4 gives
+
+                               SQ⊥ (x̄) = 0 (x̄ ∈ Q),        SQ⊥ (x̄) = ±p (x̄ ∈
+                                                                               / Q).                            (1)
+
+Step 2: off L, |Σ| ≥ ps . The subgroup pG ∼         = Cp2s−1 has order p2s−2 , and the characters trivial on
+pG are exactly those of order dividing p, since χ(px) = χ(x)p . Proposition 2.1(e) with U = pG gives
+pα πpG f = p2s−2 Σ, so Σ(x̄) = p πpG f (x) because α = 2s − 1.
+           / L, so x has a coordinate x1 or x2 prime to p and x has order ps . The same holds for every
+    Let x̄ ∈
+y ∈ x + pG. For such y the elements (1 + pt)y = y + t(py), t ∈ Z, form the coset y + ⟨py⟩ inside y + pG, and
+
+
+                                                         8
+py has order ps−1 , so this coset has ps−1 elements. By Proposition 2.1(c), f ((1 + pt)y) = 1+pt
+                                                                                                 
+                                                                                              p    f (y) = f (y).
+                                   2s−2   s−1    s−1
+So x + pG is a disjoint union of p      /p    =p     such cosets, on each of which f is constant ±1, and
+
+                                           πpG f (x) = ps−1 · (a sum of ps−1 signs).
+
+A sum of an odd number of signs is odd, hence nonzero. Therefore Σ(x̄) = ps · (odd) and |Σ(x̄)| ≥ ps for all
+x̄ ∈
+   / L.
+
+Step 3: the part on L. Each line F∗p a of Ḡ∗ not in L⊥ restricts to a nonzero form a|L on L, with kernel a
+hyperplane Qa of L, and a ∈ Q⊥ for a hyperplane Q ≤ L exactly when Q = Qa . The lines of L⊥ contribute
+                                         P
+0 at points of L. So for x̄ ∈ L, Σ(x̄) = Q SQ⊥ (x̄) over hyperplanes Q of L. For fixed Q, all terms of SQ⊥
+                                                                                   ξ (·) 
+not in L⊥ have a|L proportional to one form ξQ with kernel Q, so SQ⊥ |L = βQ Qp            with βQ ∈ Z, and
+|βQ | = p by (1) at a point of L \ Q. The forms ξQ for distinct Q are non-proportional, so Lemma 3.3(a) on
+L∼= Fnp gives
+                                X
+                                    Σ(x̄)2 = Nn p2 pn−1 (p − 1) = (pn − 1)pn+1 .
+                                    x̄∈L
+
+
+Step 4: Σ = ±ps off L. By Lemma 3.3(b), Ḡ Σ2 = (pr − 1)pr−1 = (pn+2 − 1)pn+1 . Subtracting Step 3,
+                                             P
+
+the sum over the pr − pn = pn (p2 − 1) points off L is pn+1 (pn+2 − pn ) = p2n+1 (p2 − 1). By Step 2 each
+of those points contributes at least p2s = pn+1 , for a total of at least p2n+1 (p2 − 1). Equality holds, so
+Σ(x̄) = ±ps for every x̄ ∈
+                         / L.
+
+Step 5: the contradiction.            For a hyperplane Q of L and any z̄ ∈ Ḡ,
+                                              X
+                                                 Σ(z̄ + q) = |Q| SQ⊥ (z̄).                                                  (2)
+                                                 q∈Q
+
+
+Indeed, for a line a ∈ Q⊥ all terms equal ε(a) a·z̄                 / Q⊥ the form a · q takes each value of Fp
+                                                      
+                                                    p   , and for a ∈
+equally often on Q, so the sum of a·z̄+a·q
+                                            
+                                        p     is 0.
+           / L and define w : L → {±1} by w(l) = Σ(x̄0 + l)/ps (Step 4). For a hyperplane Q of L and a
+   Fix x̄0 ∈
+coset l + Q, (2) with z̄ = x̄0 + l ∈
+                                   / L ⊇ Q and (1) give
+                                    X                   pn−1
+                                           w(l + q) =        S ⊥ (z̄) = ±p n−s = ±ps−1 .
+                                                         ps Q
+                                   q∈Q
+
+
+Apply Lemma 6.1 to u = w on L ∼
+                              = Fnp , with T =                                         w2 = pn and, for every Q,           2
+                                                                P                  P                                 P
+                                                                     w: we have                                         j cj =
+   2s−2    n
+p·p     = p . So
+
+                       p2n = T 2 + Nn (pn+1 − T 2 ),          i.e.      (Nn − 1)T 2 = Nn pn+1 − p2n .
+
+Now Nn − 1 = pNn−1 and Nn pn+1 − p2n = pn+1 (Nn − pn−1 ) = pn+1 Nn−1 . Therefore T 2 = pn = p2s−1 . But
+T is an integer and 2s − 1 is odd, so p2s−1 is not a square. This contradiction proves Theorem 2.
+
+
+7     Abelian groups of order p7
+Proof of Corollary 1. An SHDS in a group of order p7 needs p7 ≡ 3 (mod 4), so p ≡ 3 (mod 4) (for p = 2
+the order is even; for p ≡ 1 (mod 4), p7 ≡ 1), and then α = 3. Let G be abelian of order p7 with an SHDS,
+of type (a1 , . . . , ar ), a partition of 7. Cyclic G is excluded by Proposition 3.5. For r ≥ 2 Proposition 3.5
+gives a1 + a2 ≤ 4. Of the fifteen partitions of 7 this leaves
+
+                                       (17 ), (2, 15 ), (3, 14 ), (2, 2, 13 ), (2, 2, 2, 1);
+
+the others have a1 + a2 ≥ 5: (6, 1), (5, 2), (5, 1, 1), (4, 3), (4, 2, 1), (4, 1, 1, 1), (3, 3, 1), (3, 2, 2), (3, 2, 1, 1), and
+(7) is cyclic. The remaining types are treated as follows.
+
+
+                                                                9
+    • (2, 15 ) = Cp2 × Cp5 and (3, 14 ) = Cp3 × Cp4 : Lemma 4.1.
+
+    • (2, 2, 13 ) = Cp22 × Cp3 : Theorem 2 with s = 2.
+
+    • (2, 2, 2, 1) = Cp32 × Cp : Theorem 1.
+
+    • (17 ): G = Cp7 is elementary abelian.
+
+Hence G is elementary abelian.
+
+    The proof uses no result from the literature beyond the facts of Proposition 2.1 (Fourier inversion, Galois
+action on a Gauss sum, Euler’s criterion). The exponent bound of Chen, Xiang and Sehgal alone excludes
+every partition with a part at least 3, and their equal-factor theorem excludes (2, 15 ); our proofs of these
+cases are independent.
+
+
+8     Open questions
+    1. Order p11 , exponent p3 . Of the five groups Cp33 × Cp2 , Cp33 × Cp2 , Cp23 × Cp22 × Cp , Cp23 × Cp2 × Cp3 ,
+       Cp23 × Cp5 , Theorems 1, 3 and 2 settle the first, second and fifth. For the other two, Cp23 × Cp22 × Cp and
+       Cp23 × Cp2 × Cp3 , the congruences modulo p of Lemma 3.2 do not suffice for the methods of this paper:
+       for p = 3 we computed their solution space over F3 exactly, and in both groups it is not totally isotropic,
+       so the argument of Section 5 gives no contradiction there. The counting argument of Section 6 does
+       not close either. A proof would presumably need congruences modulo p2 that involve the signs of the
+       characters of order p2 .
+
+    2. Rank five in general. Proposition 5.8 is a sufficient condition. Which abelian p-groups of rank five
+       contain an SHDS, apart from Cp5 , is open beyond it.
+
+    3. Above the boundary. Everything here is on the boundary m = 4s − 1 of the exponent bound or below.
+       We do not know whether the polynomial method of Section 5 extends to groups with m > 4s − 1,
+       where the allowed subspaces and the surviving monomials are different.
+
+    4. The conjecture. Whether any abelian group other than Cpm contains an SHDS remains open.
+
+
+Role of AI
+AI assisted the derivations, the computer verification, the literature search and the exposition under the
+author’s direction. Process-separated AI reviews checked the proofs and certificates; they are not independent
+expert peer review, and no independent human expert has examined the proofs. The release repository
+records the sources, the reviews and their dispositions.
+
+
+References
+ [1] P. Camion and H. B. Mann, Antisymmetric difference sets, J. Number Theory 4 (1972), 266–268.
+
+ [2] Y. Q. Chen, Q. Xiang and S. K. Sehgal, An exponent bound on skew Hadamard abelian difference sets,
+     Des. Codes Cryptogr. 4 (1994), 313–317.
+
+ [3] C. Ding, Z. Wang and Q. Xiang, Skew Hadamard difference sets from the Ree–Tits slice symplectic
+     spreads in PG(3, 32h+1 ), J. Combin. Theory Ser. A 114 (2007), 867–887; arXiv:math/0609586.
+
+ [4] R. Egan, I. Kotsireas, S. London and P. Ó Catháin, Recent progress in the construction of Hadamard
+     matrices, arXiv:2610.27175 (2026).
+
+ [5] V. A. Garcia, On the non-existence of skew-Hadamard difference sets in certain non-abelian groups,
+     Australas. J. Combin. 95 (2026), 248–256; arXiv:2606.13536.
+
+
+                                                         10
+ [6] D. M. Gordon, La Jolla Difference Set Repository, https://github.com/dmgordo/difference-sets,
+     revision e936aab, 12 November 2026.
+
+ [7] D. Jungnickel and B. Schmidt, Difference sets: an update, in Geometry, Combinatorial Designs and
+     Related Structures (J. W. P. Hirschfeld, S. S. Magliveras and M. J. de Resmini, eds.), Cambridge
+     University Press, 1997, 89–112.
+
+ [8] E. C. Johnsen, Skew-Hadamard abelian group difference sets, J. Algebra 4 (1966), 388–402.
+
+ [9] K. Momihara, A recursive construction for skew Hadamard difference sets, Electron. J. Combin. 27(3)
+     (2020), P3.36.
+
+[10] R. E. A. C. Paley, On orthogonal matrices, J. Math. Phys. 12 (1933), 311–320.
+
+[11] C. H. Salazar-Lazaro, Generalized skew Hadamard difference sets, arXiv:1405.0045 (2014).
+
+[12] C. H. Salazar-Lazaro, Association Schemes, Codes, and Difference Sets, PhD thesis, California Institute
+     of Technology, 2007.
+
+
+
+
+                                                    11
+

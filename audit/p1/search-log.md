@@ -1,0 +1,46 @@
+# P1 search log (prior work and credit)
+
+Searched corpus and dates. "NOT PERFORMED" marks failed searches; absence is never global novelty.
+
+## Root-agent GitHub code searches (2026-12-07, before drafting)
+Raw output: gh-code-search-2026-12-07.log.
+| Query | Result |
+|---|---|
+| `gh search code CirculantHadamard --owner openai` (control) | first attempt 0 hits (anomalous); rerun: hits `openai/math` — control PASS |
+| `gh search code Johnsen skew hadamard` | 0 (run twice) |
+| `gh search code Camion Mann skew` | 0 (run twice) |
+| `gh search code skew hadamard difference set` | 20 shown: WOS/arXiv metadata mirrors; `qedavid/solverz` (signed difference sets); `google-deepmind/formal-papers` (Menon DS annotations); `vatskishan03/Hadamard`; `eliottcassidy2000/math` |
+| `gh search code skew hadamard difference elementary abelian` | 0 (run twice) |
+| `gh search code Salazar-Lazaro` | 20: unrelated name matches; `qedavid/solverz` toolbox note |
+| `gh search code Chen Xiang Sehgal` | 1: `qedavid/solverz` review R96/n07 |
+| `gh search code` in `qedavid/solverz` for "skew Hadamard", "elementary abelian", "2187", "exponent" | 30 each; screened overview files below |
+
+Screen of `qedavid/solverz` (AI-agent repository, Lean-checked; created 2026-10-22, pushed 2026-12-05): its problem is *signed* difference sets in Gordon's SDS table (P2 frame: "decide 19,082 of the 22,459 cases"). Skew Hadamard difference sets appear only as examples (Paley sets of GF(27), GF(243)) and in a remark "skew Hadamard difference set minus a PDS". The CXS bound is cited as background. No statement on skew Hadamard difference sets in non-elementary abelian groups, order 3^7 or p^7. Verdict: different object; no overlap.
+
+## Delegated scans
+- Stage 0 (2026-12-07): 00-prior-art.md — PARTIAL, nothing resolves 3^7.
+- Release rescan (2026-12-07): release-00-prior-art.md — NO-SOURCE-FOUND-IN-SCOPE for all four results. Sources stating the question open in 2026: Garcia arXiv 2606.13536 (Australas. J. Combin. 95(2)); Egan–Kotsireas–London–Ó Catháin arXiv 2610.27175, Problem 14. Gordon's database (commit e936aab, 2026-11-12) lists DS(2187,1093,546) in [3,9,9,9] and [3,3,3,9,9] as Open. Gaps: watch-list authors Feng, Weng, Y. Q. Chen, Schmidt, Leung, Muzychuk not searched by name; CXS 1994 citers not enumerated; one malformed arXiv query.
+- Salazar-Lazaro 2007 Caltech thesis read by the coordinator (pdftotext): p. 134 leaves feasibility of Prop 3.4.20 elements A, B open; no 3^7 computation.
+
+## Inaccessible / not read
+- Chen–Xiang–Sehgal, Des. Codes Cryptogr. 4 (1994) 313–317: full text not openly accessible; statement read via Salazar-Lazaro Thm 1.4 / Prop 7.3.
+- Johnsen (1966) and Camion–Mann original papers: not located.
+
+## Re-scope rescan (2026-12-07): release-01-prior-art.md
+- gh control passed (openai/math).
+- N1 (rank ≤ 4): PARTIAL-OVERLAP. Ding–Wang–Xiang arXiv math/0609586 Thm 1.1 states the CXS bound s ≤ (m+1)/4 ("if v = p^3 or p^5, G must be elementary abelian"). Consequence (scanner's inference, coordinator-checked: m ≤ rs and m ≥ 4s−1): every rank ≤ 3 case already follows from CXS; for rank 4 the residue is m = 4s−1, G = C_{p^s}^3 × C_{p^{s−1}}, with no source. → The paper must credit rank ≤ 3 to CXS.
+- N2, N3, N4 (method): NO-SOURCE-FOUND-IN-SCOPE. CXS 1994 full text not obtained (proof technique unchecked).
+- New context: Momihara EJC 2020 Problem 23 ("Can one find a skew Hadamard difference set in a nonelementary abelian group?"); Coulter–Gutekunst DCC 53 (2009) (multiplier/stabilizer structure, no rank theorem); Graham Zenodo 10.5281/zenodo.23534852 (2026-10-21, nonexistence of (243,121,60) DS in C3×C9×C9, all DS, order 3^5; abstract only).
+- Gaps: Xiang 2005 survey, Jungnickel–Schmidt 1997, Arasu–Sehgal 1999, Chen–Feng papers not opened; Semantic Scholar NOT PERFORMED (429); 25 OpenAlex citers of CXS screened by title only.
+
+## Rescan for the rank-five/rank-six additions (dispatch 22, Sonnet; run 2026-12-08 UTC = 2026-12-07 local)
+
+Statements searched: (1) rank five, a_1 + a_4 ≤ α − 1, C_{p^s}^3 × C_{p^t}^2, C_{p^s}^5; (2) rank six (Theorem 4 groups or criterion); (3) rank ≤ 6 forces order p^{4s−1} or p^{4s+1} (Corollary 2); (4) any polynomial-method/Euler-criterion rank criterion.
+
+Controls: `gh search repos difference-sets --owner dmgordo` hit dmgordo/difference-sets; `gh search code CirculantHadamard --owner openai` hit; arXiv Nov–Dec 2026 "difference set" query returned the 2026-12-04 and 2026-12-06 multiplier-conjecture papers; Zenodo and OpenAlex queries returned results.
+
+Searched: GitHub repos (8 queries, 0 relevant), GitHub code (8 queries; qedavid/solverz signed-difference-set notes cite only the CXS bound; no rank criterion), arXiv API (9 queries incl. Nov–Dec 2026 window; only known items 2606.13536, 1405.0045), Zenodo API (10 queries; signed-difference-set records 24768978, 24769058, 24913136 are a different object; 24432580 excludes (243,121,60) difference sets in C3×C9×C9, rank 3, not skew-specific), aiXiv and Hexagon search pages (HTML grep only; no SHDS item), OpenAlex citers of CXS (W1980515556, DOI 10.1007/bf01388647; 25 works, none rank-based by title) and of 1405.0045 (only Garcia).
+
+Coordinator follow-up: read the abstract of "On group codes arising from Paley-type partial difference sets and skew–Hadamard difference sets" (Des. Codes Cryptogr. 2026, doi 10.1007/s10623-026-01846-6, via OpenAlex): group codes and idempotents; no nonexistence result.
+
+Verdicts: statements 1–4 NO-SOURCE-FOUND-IN-SCOPE. Gaps: GitHub/arXiv searches are index searches, not full text; full texts of the 25 CXS citers not read; Hexagon page may be client-rendered; Google Scholar, Semantic Scholar, MathSciNet NOT PERFORMED.

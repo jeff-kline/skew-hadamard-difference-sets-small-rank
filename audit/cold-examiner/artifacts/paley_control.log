@@ -1,0 +1,3 @@
+Paley C_3^3 control: skew + difference set (lambda=6) + fhat = eps (u/p) gamma: PASS
+Paley C_7^3 control: skew + difference set (lambda=85) + fhat = eps (u/p) gamma: PASS
+Paley C_11^3 control: skew + difference set (lambda=332) + fhat = eps (u/p) gamma: PASS

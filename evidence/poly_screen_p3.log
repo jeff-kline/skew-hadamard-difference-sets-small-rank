@@ -1,0 +1,7 @@
+type (1, 1, 1) p=3 m=3 alpha=1 cap=0: N=13, subspaces=1 (all allowed), rows=3, kernel dim=10, kernel satisfies all rows=True, Gram rank=7 -> inconclusive (not isotropic)
+type (1, 1, 1, 1, 1) p=3 m=5 alpha=2 cap=1: N=121, subspaces=122 (all allowed), rows=610, kernel dim=86, kernel satisfies all rows=True, Gram rank=51 -> inconclusive (not isotropic)
+type (2, 2, 2, 1) p=3 m=7 alpha=3 cap=2: N=40, subspaces=41 (all allowed), rows=164, kernel dim=20, kernel satisfies all rows=True, Gram rank=0 -> EXCLUDED (isotropic)
+type (3, 3, 3, 2) p=3 m=11 alpha=5 cap=4: N=40, subspaces=41 (all allowed), rows=164, kernel dim=20, kernel satisfies all rows=True, Gram rank=0 -> EXCLUDED (isotropic)
+type (3, 3, 3, 1, 1) p=3 m=11 alpha=5 cap=4: N=121, subspaces=279 (all allowed), rows=1395, kernel dim=50, kernel satisfies all rows=True, Gram rank=0 -> EXCLUDED (isotropic)
+type (3, 3, 2, 2, 1) p=3 m=11 alpha=5 cap=4: N=121, subspaces=171 (all allowed), rows=855, kernel dim=63, kernel satisfies all rows=True, Gram rank=9 -> inconclusive (not isotropic)
+type (3, 3, 2, 1, 1, 1) p=3 m=11 alpha=5 cap=4: N=364, subspaces=1939 (all allowed), rows=11634, kernel dim=179, kernel satisfies all rows=True, Gram rank=18 -> inconclusive (not isotropic)

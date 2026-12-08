@@ -1,0 +1,4 @@
+p=3 type=(3, 3, 3, 2, 2, 2) alpha=7 mode=all nvar=364 #V=11377
+  V dims: {0: 1, 1: 364, 2: 11011, 3: 1}
+  rows used=981099 rank=185 solution dim=179
+  totally isotropic (sum eps^2 = 0 on solution space): True

@@ -1,0 +1,38 @@
+PASS rank4: G <=> a1<=alpha-1 on R2-surviving, m<=29 []
+PASS rank5: G <=> a1<=al-1 & (a1+a4<=al-1 | a2+a3<=al-1), m<=29 []
+PASS rank5, a1=a2: G <=> Theorem 3 (a1+a4<=al-1), m<=29 []
+PASS rank6: G <=> R6, R2-surviving m<=39 (973 claimed of 1465) []
+INFO rank6 all types m<=31: G vs R6 disagreements: 401 all non-R2: True G-claims-R6-not: 401 [(6, 1, 1, 1, 1, 1), (8, 1, 1, 1, 1, 1), (7, 2, 1, 1, 1, 1), (10, 1, 1, 1, 1, 1), (9, 2, 1, 1, 1, 1), (8, 3, 1, 1, 1, 1)]
+PASS G over all subsets I == G over k-smallest I (ranks 4-6, m<=21) []
+PASS no elementary C_p^r (r odd <= 25) claimed (all k; subsets equivalent by symmetry) []
+PASS control (4, 4, 3, 2, 1, 1) not claimed (any I)
+PASS control (3, 3, 3, 2, 1, 1) not claimed (any I)
+PASS control (3, 3, 2, 2, 2, 1) not claimed (any I)
+PASS control (2, 2, 2, 1, 1, 1) not claimed (any I)
+PASS control (3, 3, 2, 1, 1, 1) not claimed (any I)
+PASS control (1, 1, 1, 1, 1, 1, 1) not claimed (any I)
+PASS target (4, 4, 4, 1, 1, 1) claimed; R6 conds ['b']; G works for k in [3]
+PASS target (4, 4, 2, 2, 2, 1) claimed; R6 conds ['c']; G works for k in [4]
+PASS target (3, 3, 3, 3, 2, 1) claimed; R6 conds ['a']; G works for k in [0, 1, 2, 3, 4, 5, 6]
+PASS target (3, 3, 3, 2, 2, 2) claimed; R6 conds ['a']; G works for k in [0, 1, 2, 3, 4, 5, 6]
+PASS a1=a2: R6 <=> (a)|(b)|(c) (no separate a1<=al-1), m<=59 []
+INFO a1=a2: example covered only by (a): (2, 2, 2, 2, 2, 1)
+INFO a1=a2: example covered only by (b): (4, 4, 4, 1, 1, 1)
+INFO a1=a2: example covered only by (c): (4, 4, 2, 2, 2, 1)
+
+Rank-6 types, m<=15 odd, a1=a2=s>=2, m>=4s-1 (not excluded by exponent bound / equal-factor theorem):
+  (2, 2, 2, 1, 1, 1) m=9 s=2 m=4s+1: R6=False []  G=False
+  (3, 3, 2, 1, 1, 1) m=11 s=3 boundary: R6=False []  G=False
+  (2, 2, 2, 2, 2, 1) m=11 s=2 m>=4s+3: R6=True ['a']  G=True
+  (3, 3, 3, 2, 1, 1) m=13 s=3 m=4s+1: R6=False []  G=False
+  (3, 3, 2, 2, 2, 1) m=13 s=3 m=4s+1: R6=False []  G=False
+  (4, 4, 4, 1, 1, 1) m=15 s=4 boundary: R6=True ['b']  G=True
+  (4, 4, 3, 2, 1, 1) m=15 s=4 boundary: R6=False []  G=False
+  (4, 4, 2, 2, 2, 1) m=15 s=4 boundary: R6=True ['c']  G=True
+  (3, 3, 3, 3, 2, 1) m=15 s=3 m>=4s+3: R6=True ['a']  G=True
+  (3, 3, 3, 2, 2, 2) m=15 s=3 m>=4s+3: R6=True ['a']  G=True
+
+ALL CHECKS PASS
+real 1.26
+user 1.24
+sys 0.01

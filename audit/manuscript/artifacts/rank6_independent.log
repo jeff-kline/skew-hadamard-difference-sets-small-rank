@@ -1,0 +1,30 @@
+p=3 type=(4, 4, 4, 1, 1, 1) alpha=7 mode=all nvar=364 #V=2407
+  V dims: {0: 1, 1: 364, 2: 1534, 3: 508}
+  rows used=227151 rank=224 solution dim=140
+  totally isotropic (sum eps^2 = 0 on solution space): True
+real 76.96
+p=3 type=(4, 4, 2, 2, 2, 1) alpha=7 mode=all nvar=364 #V=4855
+  V dims: {0: 1, 1: 364, 2: 4450, 3: 40}
+  rows used=450711 rank=202 solution dim=162
+  totally isotropic (sum eps^2 = 0 on solution space): True
+real 129.95
+p=3 type=(3, 3, 3, 3, 2, 1) alpha=7 mode=all nvar=364 #V=11416
+  V dims: {0: 1, 1: 364, 2: 11011, 3: 40}
+  rows used=982152 rank=198 solution dim=166
+  totally isotropic (sum eps^2 = 0 on solution space): True
+real 280.59
+p=3 type=(3, 3, 3, 2, 2, 2) alpha=7 mode=all nvar=364 #V=11377
+  V dims: {0: 1, 1: 364, 2: 11011, 3: 1}
+  rows used=981099 rank=185 solution dim=179
+  totally isotropic (sum eps^2 = 0 on solution space): True
+real 281.72
+p=3 type=(4, 4, 3, 2, 1, 1) alpha=7 mode=all nvar=364 #V=1975
+  V dims: {0: 1, 1: 364, 2: 1534, 3: 76}
+  rows used=215487 rank=193 solution dim=171
+  totally isotropic (sum eps^2 = 0 on solution space): False
+real 66.24
+p=3 type=(3, 3, 3, 2, 1, 1) alpha=6 mode=all nvar=364 #V=1939
+  V dims: {0: 1, 1: 364, 2: 1534, 3: 40}
+  rows used=214515 rank=177 solution dim=187
+  totally isotropic (sum eps^2 = 0 on solution space): False
+real 62.06

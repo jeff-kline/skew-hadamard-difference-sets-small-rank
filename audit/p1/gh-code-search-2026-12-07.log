@@ -1,0 +1,55 @@
+=== gh search code CirculantHadamard --owner openai
+0 hits
+=== gh search code Johnsen skew hadamard
+0 hits
+=== gh search code Camion Mann skew
+0 hits
+=== gh search code skew hadamard difference set
+20 hits
+  debanjanmahata/icdm2017 data/WOS_000349762000005.json
+  debanjanmahata/icdm2017 data/WOS_000318173000013.json
+  debanjanmahata/icdm2017 data/WOS_000268744100001.json
+  qedavid/solverz problems/signed-difference-sets/papers/P2/drafts/fix/s09-order.md
+  vatskishan03/Hadamard NOVELTY.md
+  eliottcassidy2000/math 03-artifacts/drafts/web-synthesis-opus-S5.md
+  qedavid/solverz problems/signed-difference-sets/lean/SignedDifferenceSets/SkewPds.lean
+  qedavid/solverz problems/signed-difference-sets/reviews/R34.md
+  qedavid/solverz problems/signed-difference-sets/reviews/R96/n10.md
+  qedavid/solverz problems/signed-difference-sets/papers/P2/frame.md
+  HeinrichHartmann/arxiv_meta 2013/2013-05-09.json
+  HeinrichHartmann/arxiv_meta 2014/2014-05-02.json
+  qedavid/solverz problems/signed-difference-sets/papers/P2/drafts/c7-log.md
+  qedavid/solverz problems/signed-difference-sets/papers/P2/drafts/fix/items-s03.md
+  qedavid/solverz problems/signed-difference-sets/papers/P2/drafts/fix/items-s08.md
+  qedavid/solverz problems/signed-difference-sets/papers/P2/drafts/fix/items-s10.md
+  qedavid/solverz problems/signed-difference-sets/papers/P2/drafts/fix/items-s04.md
+  google-deepmind/formal-papers annotations/PaperLib/Combinatorics/MenonDifferenceSet/Drad.jsonl
+  qedavid/solverz problems/signed-difference-sets/papers/P2/drafts/fix/s09-report.md
+  qedavid/solverz problems/signed-difference-sets/papers/P2/drafts/structure-review.md
+=== gh search code skew hadamard difference elementary abelian
+0 hits
+=== gh search code Salazar-Lazaro
+20 hits
+  wadefagen/datasets teachers-ranked-as-excellent/raw_txt/spring14list.txt
+  wadefagen/datasets teachers-ranked-as-excellent/raw_txt/tre-2017-fall.txt
+  cirosantilli/expired-domain-names-by-day-2019 08/07/83
+  cirosantilli/expired-domain-names-by-day-2019 08/07/35
+  davidar/dblp.yaml conf/eh.bib
+  davidar/dblp.yaml conf/ices.bib
+  davidar/dblp.yaml conf/eh.yaml
+  wadefagen/datasets teachers-ranked-as-excellent/csv/tre-sp2014.csv
+  wadefagen/datasets teachers-ranked-as-excellent/csv/tre-fa2017.csv
+  davidar/dblp.yaml conf/ices.yaml
+  alexcpsec/coursera-bigdata-hw HW3/hw3data/x0102
+  SJTU-YONGFU-RESEARCH-GRP/CIRDC CIRDC/7274859/2016.json
+  sgeos/sgeos.github.io _posts/2026-03-06-error_correction_recursion_problem.markdown
+  illinois/teachers-ranked-as-excellent raw_txt/spring14list.txt
+  SJTU-YONGFU-RESEARCH-GRP/CIRDC CIRDC/6360/1999.json
+  illinois/teachers-ranked-as-excellent raw_txt/tre-2017-fall.txt
+  SJTU-YONGFU-RESEARCH-GRP/CIRDC CIRDC/6342/1999.json
+  dhruvgairola/bigData-coursera hw3/hw3data/x0102
+  qedavid/solverz toolbox/pure-math/difference-sets.md
+  SJTU-YONGFU-RESEARCH-GRP/CIRDC CIRDC/8847268/2019.json
+=== gh search code Chen Xiang Sehgal
+1 hits
+  qedavid/solverz problems/signed-difference-sets/reviews/R96/n07.md

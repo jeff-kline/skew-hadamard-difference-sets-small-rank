@@ -1,0 +1,67 @@
+s= 2 p= 3: budget tight; T^2 = p^3 yes; square False
+s= 2 p= 7: budget tight; T^2 = p^3 yes; square False
+s= 2 p=11: budget tight; T^2 = p^3 yes; square False
+s= 2 p=19: budget tight; T^2 = p^3 yes; square False
+s= 2 p=23: budget tight; T^2 = p^3 yes; square False
+s= 2 p=31: budget tight; T^2 = p^3 yes; square False
+s= 3 p= 3: budget tight; T^2 = p^5 yes; square False
+s= 3 p= 7: budget tight; T^2 = p^5 yes; square False
+s= 3 p=11: budget tight; T^2 = p^5 yes; square False
+s= 3 p=19: budget tight; T^2 = p^5 yes; square False
+s= 3 p=23: budget tight; T^2 = p^5 yes; square False
+s= 3 p=31: budget tight; T^2 = p^5 yes; square False
+s= 4 p= 3: budget tight; T^2 = p^7 yes; square False
+s= 4 p= 7: budget tight; T^2 = p^7 yes; square False
+s= 4 p=11: budget tight; T^2 = p^7 yes; square False
+s= 4 p=19: budget tight; T^2 = p^7 yes; square False
+s= 4 p=23: budget tight; T^2 = p^7 yes; square False
+s= 4 p=31: budget tight; T^2 = p^7 yes; square False
+s= 5 p= 3: budget tight; T^2 = p^9 yes; square False
+s= 5 p= 7: budget tight; T^2 = p^9 yes; square False
+s= 5 p=11: budget tight; T^2 = p^9 yes; square False
+s= 5 p=19: budget tight; T^2 = p^9 yes; square False
+s= 5 p=23: budget tight; T^2 = p^9 yes; square False
+s= 5 p=31: budget tight; T^2 = p^9 yes; square False
+s= 6 p= 3: budget tight; T^2 = p^11 yes; square False
+s= 6 p= 7: budget tight; T^2 = p^11 yes; square False
+s= 6 p=11: budget tight; T^2 = p^11 yes; square False
+s= 6 p=19: budget tight; T^2 = p^11 yes; square False
+s= 6 p=23: budget tight; T^2 = p^11 yes; square False
+s= 6 p=31: budget tight; T^2 = p^11 yes; square False
+s= 7 p= 3: budget tight; T^2 = p^13 yes; square False
+s= 7 p= 7: budget tight; T^2 = p^13 yes; square False
+s= 7 p=11: budget tight; T^2 = p^13 yes; square False
+s= 7 p=19: budget tight; T^2 = p^13 yes; square False
+s= 7 p=23: budget tight; T^2 = p^13 yes; square False
+s= 7 p=31: budget tight; T^2 = p^13 yes; square False
+s= 8 p= 3: budget tight; T^2 = p^15 yes; square False
+s= 8 p= 7: budget tight; T^2 = p^15 yes; square False
+s= 8 p=11: budget tight; T^2 = p^15 yes; square False
+s= 8 p=19: budget tight; T^2 = p^15 yes; square False
+s= 8 p=23: budget tight; T^2 = p^15 yes; square False
+s= 8 p=31: budget tight; T^2 = p^15 yes; square False
+s= 9 p= 3: budget tight; T^2 = p^17 yes; square False
+s= 9 p= 7: budget tight; T^2 = p^17 yes; square False
+s= 9 p=11: budget tight; T^2 = p^17 yes; square False
+s= 9 p=19: budget tight; T^2 = p^17 yes; square False
+s= 9 p=23: budget tight; T^2 = p^17 yes; square False
+s= 9 p=31: budget tight; T^2 = p^17 yes; square False
+s=10 p= 3: budget tight; T^2 = p^19 yes; square False
+s=10 p= 7: budget tight; T^2 = p^19 yes; square False
+s=10 p=11: budget tight; T^2 = p^19 yes; square False
+s=10 p=19: budget tight; T^2 = p^19 yes; square False
+s=10 p=23: budget tight; T^2 = p^19 yes; square False
+s=10 p=31: budget tight; T^2 = p^19 yes; square False
+s=11 p= 3: budget tight; T^2 = p^21 yes; square False
+s=11 p= 7: budget tight; T^2 = p^21 yes; square False
+s=11 p=11: budget tight; T^2 = p^21 yes; square False
+s=11 p=19: budget tight; T^2 = p^21 yes; square False
+s=11 p=23: budget tight; T^2 = p^21 yes; square False
+s=11 p=31: budget tight; T^2 = p^21 yes; square False
+s=12 p= 3: budget tight; T^2 = p^23 yes; square False
+s=12 p= 7: budget tight; T^2 = p^23 yes; square False
+s=12 p=11: budget tight; T^2 = p^23 yes; square False
+s=12 p=19: budget tight; T^2 = p^23 yes; square False
+s=12 p=23: budget tight; T^2 = p^23 yes; square False
+s=12 p=31: budget tight; T^2 = p^23 yes; square False
+ALL PASS
