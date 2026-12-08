@@ -30,7 +30,7 @@ The description of the character values by one sign per cyclic subgroup restates
 The first table is Figure 1 of the paper. It counts the non-elementary abelian $p$-groups of order up to $p^{15}$ by rank, for every prime $p\equiv 3\pmod 4$. Each mark is one group that the earlier results (the exponent bound and the equal-factor theorem) do not exclude: ■ is excluded by Theorems 1 to 4, □ by Proposition 5.10, and ○ by no result here. A dot means that the earlier results exclude every group of that rank and order, and a dash means there is no such group. Ranks up to four contain no remaining group (Theorem 1).
 
 | rank | order $p^7$ | $p^9$ | $p^{11}$ | $p^{13}$ | $p^{15}$ |
-|---|:-:|:-:|:-:|:-:|:-:|
+|---|---|---|---|---|---|
 | at most 3 | · | · | · | · | · |
 | 4 | ■ | · | ■ | · | ■ |
 | 5 | ■ | ○ | ■ ○ | ■ ○ | ■■■ ○ |

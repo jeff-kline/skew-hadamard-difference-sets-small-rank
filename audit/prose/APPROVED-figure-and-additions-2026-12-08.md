@@ -77,7 +77,7 @@ CITATION.cff abstract updated to match. README section as approved:
 The first table is Figure 1 of the paper. It counts the non-elementary abelian $p$-groups of order up to $p^{15}$ by rank, for every prime $p\equiv 3\pmod 4$. Each mark is one group that the earlier results (the exponent bound and the equal-factor theorem) do not exclude: ■ is excluded by Theorems 1 to 4, □ by Proposition 5.10, and ○ by no result here. A dot means that the earlier results exclude every group of that rank and order, and a dash means there is no such group. Ranks up to four contain no remaining group (Theorem 1).
 
 | rank | order $p^7$ | $p^9$ | $p^{11}$ | $p^{13}$ | $p^{15}$ |
-|---|:-:|:-:|:-:|:-:|:-:|
+|---|---|---|---|---|---|
 | at most 3 | · | · | · | · | · |
 | 4 | ■ | · | ■ | · | ■ |
 | 5 | ■ | ○ | ■ ○ | ■ ○ | ■■■ ○ |
@@ -100,3 +100,5 @@ The second table covers abelian $p$-groups of rank at most six, by exponent $p^s
 
 "Earlier" means that the exponent bound or the equal-factor theorem excludes every such group. "Settled" means that no such group contains a skew Hadamard difference set, by those results and this paper. An "open" cell counts the groups that no result excludes. A dash means there is no such group. `code/status_map.py` reproduces both tables.
 
+
+Rendering fix (2026-12-08, no change of wording): the census table uses default column alignment instead of centred columns, because GitHub dropped the exponents of the math in centred header cells (owner screenshot).
