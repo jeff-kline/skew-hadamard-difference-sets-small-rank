@@ -1,22 +1,28 @@
 # Admission record
 
-Current verdict: ADMITTED for version 0.1.0. Version 0.2.0 is a release candidate and is not yet admitted.
+**Current verdict: ADMITTED.** Version 0.2.0, 9 December 2026 (Chicago); version 0.1.0 remains admitted (below).
 
-## Version 0.2.0 (candidate)
+## Version 0.2.0
 
-**Candidate, prepared 9 December 2026; not yet tagged or archived.** Version 0.1.0 remains admitted (below).
+**Verdict: ADMITTED.** Version 0.2.0, 9 December 2026 (Chicago). Jeffery Kline. Prepared under the [public research standard](https://jeff-kline.github.io/posts/research-program/index.html).
 
 | Gate | State | Evidence |
 | --- | --- | --- |
 | P1, prior work | PASS for the searched scope | A rescan on 9 December 2026 of GitHub repositories, code and commits, Zenodo, arXiv, aiXiv, Hexagon, OpenAlex and Semantic Scholar found no earlier statement of Proposition 5.12, Corollaries 3 and 4 or Theorems 5 and 6, and no work citing or following version 0.1.0. A code-search control on this repository failed (not yet indexed), so code-search negatives for reproductions are weak. [Search log](audit/p1/search-log.md) |
 | A1, claim consistency | PASS | The author approved the new and changed abstract, introduction and README sentences on 9 December 2026, then two audit-driven changes: Theorem 5 is marked as the principal result of version 0.2.0, and the abstract, Section 1.1 and README state that rank five uses the exponent bound. A prover, a separate validator, a table recount, a manuscript audit and a claims and privacy audit (process-separated AI agents) checked the additions; their findings were fixed. Theorem 6 depends on the equal-factor theorem of Camion and Mann, cited through Salazar-Lazaro. [Audit records](audit/README.md) |
-| R1, reproducibility and stewardship | PENDING the archive | `make verify` printed `ALL MATCH` for all ten checks on 9 December 2026, and the sixteen-page PDF rebuilt identically. The archive comparison follows the tag. [Verification](VERIFICATION.md) · [Corrections](CORRECTIONS.md) |
+| R1, reproducibility and stewardship | PASS | `make verify` printed `ALL MATCH` for all ten checks on 9 December 2026 on the tagged tree. The Zenodo ZIP matches the GitHub tag zipball byte for byte, and its manifest verifies all 87 listed files in a clean extraction, where the sixteen-page PDF rebuilt identically. In that extraction the first `make paper` stops on a rerun warning and the second succeeds; see [Corrections](CORRECTIONS.md). [Verification](VERIFICATION.md) |
 
 **Obstacle.** Version 0.1.0 named $C_{p^3}^2\times C_{p^2}^2\times C_p$ as open and recorded at $p=3$ that its full solution space of the congruences is not totally isotropic. Proposition 5.12 excludes it by evaluating a different quadratic form on fewer congruences (Remark 5.14).
 
 **Reach.** The same criterion settles rank five, leaves three groups in rank six, excludes the family $C_{p^2}^k\times C_p$ for every $k\ge2$, and closes 17 of the 74 groups of order at most $p^{17}$ that version 0.1.0 left open (a census of all groups, `code/status_map.py`, confirmed by a separately written recount).
 
 **Correction.** Figure 1 of version 0.1.0 gave 11 remaining groups at order $p^{13}$ instead of 12 ([Corrections](CORRECTIONS.md)).
+
+GitHub published v0.2.0 on 9 December 2026 at 16:01 UTC (10:01 Chicago). The tag points to commit `28aee69b2e6e0836afd92a6ca307412509da4b75`. Zenodo lists 9 December 2026 as the publication date. [GitHub release](https://github.com/jeff-kline/skew-hadamard-difference-sets-small-rank/releases/tag/v0.2.0) · [Version DOI](https://doi.org/10.5281/zenodo.25017372) · [Concept DOI](https://doi.org/10.5281/zenodo.24973195)
+
+The GitHub zipball, downloaded twice, and the Zenodo file are 699319 bytes each. Their common SHA-256 is `522f3353e11f86209a011f4cb714aad16f9599b43f7bfb7385265d914fc92c91`. Zenodo's MD5 is `092cf7ce49b4cabe1353dbe756d7f3ec`. The default branch carries the postpublication DOI and admission record.
+
+The author approved the release notes, the tag and release, and the admission records, and gave the admission verdict on 9 December 2026.
 
 ## Version 0.1.0
 

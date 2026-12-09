@@ -25,4 +25,4 @@ On 9 December 2026 `make verify` printed `ALL MATCH` for all ten checks (about 1
 
 The archived edition used Python 3.9.6 with NumPy 2.0.2, GNU Make 3.81 and pdfTeX 1.40.22 (TeX Live 2021). Another TeX installation may build a PDF that differs in bytes. The [SHA-256 manifest](MANIFEST.sha256) pins every tracked file except itself. After rebuilding from a clean extraction, run `shasum -a 256 -c MANIFEST.sha256` to confirm that the regenerated PDF matches the frozen copy.
 
-The archive comparison and its checksums for version 0.1.0 are recorded in the [admission record](ADMISSION.md); those for version 0.2.0 will be added after archiving.
+In a clean extraction of the version 0.2.0 archive, run `make paper` twice: the first run stops on a rerun warning (see [Corrections](CORRECTIONS.md)). The default branch no longer needs the second run. The postpublication reading copy adds the version DOI on the title page; its SHA-256 is `ed69d36b21b24b75b5715c2972d6b441fe261911932807fbb6360ff1c30b5298`. The archive comparisons and their checksums are recorded in the [admission record](ADMISSION.md).
