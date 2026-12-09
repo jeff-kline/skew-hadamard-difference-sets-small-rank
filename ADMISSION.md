@@ -1,6 +1,26 @@
 # Admission record
 
-**Current verdict: ADMITTED.** Version 0.1.0, 8 December 2026 (Chicago). Jeffery Kline. Prepared under the [public research standard](https://jeff-kline.github.io/posts/research-program/index.html).
+Current verdict: ADMITTED for version 0.1.0. Version 0.2.0 is a release candidate and is not yet admitted.
+
+## Version 0.2.0 (candidate)
+
+**Candidate, prepared 9 December 2026; not yet tagged or archived.** Version 0.1.0 remains admitted (below).
+
+| Gate | State | Evidence |
+| --- | --- | --- |
+| P1, prior work | PASS for the searched scope | A rescan on 9 December 2026 of GitHub repositories, code and commits, Zenodo, arXiv, aiXiv, Hexagon, OpenAlex and Semantic Scholar found no earlier statement of Proposition 5.12, Corollaries 3 and 4 or Theorems 5 and 6, and no work citing or following version 0.1.0. A code-search control on this repository failed (not yet indexed), so code-search negatives for reproductions are weak. [Search log](audit/p1/search-log.md) |
+| A1, claim consistency | PASS | The author approved the new and changed abstract, introduction and README sentences on 9 December 2026, then two audit-driven changes: Theorem 5 is marked as the principal result of version 0.2.0, and the abstract, Section 1.1 and README state that rank five uses the exponent bound. A prover, a separate validator, a table recount, a manuscript audit and a claims and privacy audit (process-separated AI agents) checked the additions; their findings were fixed. Theorem 6 depends on the equal-factor theorem of Camion and Mann, cited through Salazar-Lazaro. [Audit records](audit/README.md) |
+| R1, reproducibility and stewardship | PENDING the archive | `make verify` printed `ALL MATCH` for all ten checks on 9 December 2026, and the sixteen-page PDF rebuilt identically. The archive comparison follows the tag. [Verification](VERIFICATION.md) · [Corrections](CORRECTIONS.md) |
+
+**Obstacle.** Version 0.1.0 named $C_{p^3}^2\times C_{p^2}^2\times C_p$ as open and recorded at $p=3$ that its full solution space of the congruences is not totally isotropic. Proposition 5.12 excludes it by evaluating a different quadratic form on fewer congruences (Remark 5.14).
+
+**Reach.** The same criterion settles rank five, leaves three groups in rank six, excludes the family $C_{p^2}^k\times C_p$ for every $k\ge2$, and closes 17 of the 74 groups of order at most $p^{17}$ that version 0.1.0 left open (a census of all groups, `code/status_map.py`, confirmed by a separately written recount).
+
+**Correction.** Figure 1 of version 0.1.0 gave 11 remaining groups at order $p^{13}$ instead of 12 ([Corrections](CORRECTIONS.md)).
+
+## Version 0.1.0
+
+**Verdict: ADMITTED.** Version 0.1.0, 8 December 2026 (Chicago). Jeffery Kline. Prepared under the [public research standard](https://jeff-kline.github.io/posts/research-program/index.html).
 
 | Gate | State | Evidence |
 | --- | --- | --- |

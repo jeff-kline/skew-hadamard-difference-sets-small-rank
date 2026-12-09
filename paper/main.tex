@@ -31,12 +31,12 @@
 \setlength{\emergencystretch}{1.2em}
 \title{Skew Hadamard difference sets\\in abelian groups of small rank}
 \author{Jeffery Kline}
-\date{Version 0.1.0, 8 December 2026\quad\small\href{https://doi.org/10.5281/zenodo.24973196}{doi:10.5281/zenodo.24973196}}
+\date{Version 0.2.0, 9 December 2026}
 \begin{document}
 \maketitle
 
 \begin{abstract}
-A skew Hadamard difference set in an abelian group $G$ of odd order $v$ is a set $D$ such that $G$ is the disjoint union of $D$, $-D$ and $\{0\}$, and every nonzero element of $G$ is a difference of exactly $(v-3)/4$ ordered pairs of elements of $D$. Paley's construction gives one in every elementary abelian group of order $p^m$ with $p\equiv3\pmod4$ and $m$ odd, and it has been conjectured since at least 1997 that no other abelian group contains one. We prove the following. First, the only abelian $p$-groups of rank at most four that contain a skew Hadamard difference set are $C_p$ and $C_p^3$. Second, for every $s\ge2$ and every prime $p\equiv3\pmod4$, the group $C_{p^s}^2\times C_p^{2s-1}$ contains none. Third, every abelian group of order $p^7$ that contains one is elementary abelian; $p^7$ is the smallest order at which the conjecture was open. Fourth, criteria in ranks five and six exclude infinitely many further groups, among them $C_{p^s}^3\times C_{p^t}^2$ for every odd $s\ge3$ and $1\le t\le s$; with the known exponent bound they show that an abelian $p$-group of rank at most six and exponent $p^s$, $s\ge2$, that contains one has order $p^{4s-1}$ or $p^{4s+1}$. The proofs express the function that is $1$ on $-D$, $-1$ on $D$ and $0$ at $0$ through Legendre symbols on $G/pG$, with one sign for each cyclic subgroup of the character group, and use the congruences that integrality imposes on these signs. In ranks four to six, Euler's criterion turns the congruences into linear conditions on a polynomial over $\mathbb F_p$ that encodes the signs, and they remove every pair of terms that could make the sum of the squared signs nonzero. For the family, divisibility and Parseval's identity fix the absolute value of the order-$p$ part off a subspace, and a final count yields an integer whose square is $p^{2s-1}$.
+A skew Hadamard difference set in an abelian group $G$ of odd order $v$ is a set $D$ such that $G$ is the disjoint union of $D$, $-D$ and $\{0\}$, and every nonzero element of $G$ is a difference of exactly $(v-3)/4$ ordered pairs of elements of $D$. Paley's construction gives one in every elementary abelian group of order $p^m$ with $p\equiv3\pmod4$ and $m$ odd, and it has been conjectured since at least 1997 that no other abelian group contains one. We prove the following. First, the only abelian $p$-groups of rank at most five that contain a skew Hadamard difference set are $C_p$, $C_p^3$ and $C_p^5$; in rank five the proof uses the exponent bound of Chen, Xiang and Sehgal. Second, for every $s\ge2$ and every prime $p\equiv3\pmod4$, the group $C_{p^s}^2\times C_p^{2s-1}$ contains none. Third, every abelian group of order $p^7$ that contains one is elementary abelian; $p^7$ is the smallest order at which the conjecture was open. Fourth, a non-elementary abelian $p$-group of rank six that contains one is $C_{p^2}^3\times C_p^3$, $C_{p^3}^2\times C_{p^2}\times C_p^3$ or $C_{p^3}^2\times C_{p^2}^3\times C_p$; this result uses the equal-factor theorem of Camion and Mann. A criterion in every rank also excludes $C_{p^2}^k\times C_p$ for every $k\ge2$. The proofs express the function that is $1$ on $-D$, $-1$ on $D$ and $0$ at $0$ through Legendre symbols on $G/pG$, with one sign for each cyclic subgroup of the character group, and use the congruences that integrality imposes on these signs. In ranks four to six, Euler's criterion turns the congruences into linear conditions on a polynomial over $\mathbb F_p$ that encodes the signs, and they remove every pair of terms that could make the sum of the squared signs nonzero; the same argument applies to the signs of the characters that are trivial on some of the cyclic factors. For the family, divisibility and Parseval's identity fix the absolute value of the order-$p$ part off a subspace, and a final count yields an integer whose square is $p^{2s-1}$.
 \end{abstract}
 
 \section{Introduction}\label{sec:intro}
@@ -81,13 +81,27 @@ Theorems~\ref{th:rank5} and~\ref{th:rank6} are cases of a criterion that applies
 For every prime $p$, every abelian group of order $p^7$ that contains a skew Hadamard difference set is elementary abelian.
 \end{corollary}
 
-For $p\equiv3\pmod4$ the elementary abelian group $C_p^7$ does contain one, and for other $p$ there is none, since $p^7\not\equiv3\pmod4$. Order $p^7$ is the smallest order at which the conjecture was open: the exponent bound of Chen, Xiang and Sehgal excludes every exponent $p^s$ with $s\ge2$ when $m<4s-1$, and so every non-elementary group of order $p^m$ with $m\le5$. At order $p^7$ it leaves the exponent $p^2$; there the equal-factor theorem of Camion and Mann (Section~\ref{sec:earlier}) excludes $C_{p^2}\times C_p^5$, and the two groups $C_{p^2}^3\times C_p$ and $C_{p^2}^2\times C_p^3$ remain. Theorem~\ref{th:rank4} and Theorem~\ref{th:family} (with $s=2$) settle them. Five groups of order $p^{11}$ and exponent $p^3$ lie on the boundary of the bound and have equal top factors; of these $C_{p^3}^3\times C_{p^2}$ is covered by Theorem~\ref{th:rank4}, $C_{p^3}^2\times C_p^5$ by Theorem~\ref{th:family}, and $C_{p^3}^3\times C_p^2$ by Theorem~\ref{th:rank5}. The other two, $C_{p^3}^2\times C_{p^2}^2\times C_p$ and $C_{p^3}^2\times C_{p^2}\times C_p^3$, remain open (Section~\ref{sec:open}).
+For $p\equiv3\pmod4$ the elementary abelian group $C_p^7$ does contain one, and for other $p$ there is none, since $p^7\not\equiv3\pmod4$. Order $p^7$ is the smallest order at which the conjecture was open: the exponent bound of Chen, Xiang and Sehgal excludes every exponent $p^s$ with $s\ge2$ when $m<4s-1$, and so every non-elementary group of order $p^m$ with $m\le5$. At order $p^7$ it leaves the exponent $p^2$; there the equal-factor theorem of Camion and Mann (Section~\ref{sec:earlier}) excludes $C_{p^2}\times C_p^5$, and the two groups $C_{p^2}^3\times C_p$ and $C_{p^2}^2\times C_p^3$ remain. Theorem~\ref{th:rank4} and Theorem~\ref{th:family} (with $s=2$) settle them. Five groups of order $p^{11}$ and exponent $p^3$ lie on the boundary of the bound and have equal top factors; of these $C_{p^3}^3\times C_{p^2}$ is covered by Theorem~\ref{th:rank4}, $C_{p^3}^2\times C_p^5$ by Theorem~\ref{th:family}, and $C_{p^3}^3\times C_p^2$ by Theorem~\ref{th:rank5}. Theorem~\ref{th:rank5b} settles $C_{p^3}^2\times C_{p^2}^2\times C_p$; $C_{p^3}^2\times C_{p^2}\times C_p^3$ remains open (Section~\ref{sec:open}).
 
 \begin{corollary}[two orders per exponent]\label{cor:twoorders}
 Let $s\ge2$. If an abelian $p$-group of rank at most six and exponent $p^s$ contains a skew Hadamard difference set, then its order is $p^{4s-1}$ or $p^{4s+1}$.
 \end{corollary}
 
 Corollary~\ref{cor:twoorders} uses the exponent bound of Chen, Xiang and Sehgal; the proof is in Section~\ref{sec:rank6}.
+
+The congruences behind Theorems~\ref{th:rank5} and~\ref{th:rank6} still apply after some cyclic factors of $G$ are set aside (Proposition~\ref{prop:Q}). With the exponent bound this settles rank five, and with the equal-factor theorem it leaves three groups in rank six.
+
+\begin{theorem}[rank five]\label{th:rank5b}
+Let $p$ be a prime and let $G$ be an abelian $p$-group of rank five. If $G$ contains a skew Hadamard difference set, then $G\cong C_p^5$ (and $p\equiv3\pmod4$).
+\end{theorem}
+
+Paley's construction gives one in $C_p^5$. The proof uses the exponent bound; a second proof uses the equal-factor theorem instead (Section~\ref{sec:quot}). Theorem~\ref{th:rank5b} implies Theorem~\ref{th:rank5}. Its main step, Corollary~\ref{cor:R4}, excludes every group of rank $r\ge4$ with $a_1+a_5+\dots+a_r\le\alpha-1$, for instance $C_{p^2}^4\times C_p$ of order $p^9$ and $C_{p^3}^2\times C_{p^2}^2\times C_p$ of order $p^{11}$.
+
+\begin{theorem}[rank at most six]\label{th:rank6b}
+If an abelian $p$-group of rank at most six contains a skew Hadamard difference set, then it is elementary abelian or it is one of $C_{p^2}^3\times C_p^3$, $C_{p^3}^2\times C_{p^2}\times C_p^3$ and $C_{p^3}^2\times C_{p^2}^3\times C_p$, of orders $p^9$, $p^{11}$ and $p^{13}$.
+\end{theorem}
+
+The proof uses the equal-factor theorem of Camion and Mann (Section~\ref{sec:earlier}), which we cite through Salazar-Lazaro and have not compared with the original; no other result of this paper depends on it. Proposition~\ref{prop:Q} excludes none of the three groups that remain. In every rank, Corollary~\ref{cor:family2} excludes $C_{p^2}^k\times C_p$ for all $k\ge2$.
 
 \subsection{Earlier work and credit}\label{sec:earlier}
 
@@ -108,6 +122,7 @@ The groups of Theorem~\ref{th:family}, and all five groups of order $p^{11}$ and
 \newcommand{\New}{\ensuremath{\scriptstyle\blacksquare}}
 \newcommand{\Prp}{\ensuremath{\scriptstyle\square}}
 \newcommand{\Opn}{\ensuremath{\circ}}
+\newcommand{\Qmk}{\ensuremath{\scriptstyle\blacklozenge}}
 \begin{tabular}{lccccc}
 \toprule
 & \multicolumn{5}{c}{order}\\
@@ -117,18 +132,18 @@ rank & $p^7$ & $p^9$ & $p^{11}$ & $p^{13}$ & $p^{15}$\\
 at most 3 & \Old & \Old & \Old & \Old & \Old\\
 4 & \New & \Old & \New & \Old & \New\\
 \cmidrule(lr){1-6}
-5 & \New & \Opn & \New\ \Opn & \New\ \Opn & \New\New\New\ \Opn\\
-6 & \Old & \Opn & \New\ \Opn & \Opn\Opn & \New\New\New\New\ \Opn\\
-at least 7 & -- & \Opn & \New\ \Opn\Opn\Opn & $9\times$\Opn & \New\Prp\ $17\times$\Opn\\
+5 & \New & \Qmk & \New\ \Qmk & \New\ \Qmk & \New\New\New\ \Qmk\\
+6 & \Old & \Opn & \New\ \Opn & \Qmk\ \Opn & \New\New\New\New\ \Qmk\\
+at least 7 & -- & \Opn & \New\ \Opn\Opn\Opn & \Qmk\ $8\times$\Opn & \New\Prp\Qmk\ $16\times$\Opn\\
 \midrule
-excluded here & 2 & 0 & 4 & 1 & 10\\
-remaining & \textbf{0} & 3 & 5 & 11 & 19\\
+excluded here & 2 & 1 & 5 & 4 & 13\\
+remaining & \textbf{0} & 2 & 4 & 9 & 16\\
 \bottomrule
 \end{tabular}
 
 \smallskip
-{\small \New\ excluded by Theorems~\ref{th:rank4} to~\ref{th:rank6}\qquad \Prp\ excluded by Proposition~\ref{prop:G}\qquad \Opn\ excluded by no result here\par}
-\caption{Non-elementary abelian $p$-groups of order $p^m$, $7\le m\le15$, by rank, for every prime $p\equiv3\pmod4$; each square or circle is one group that the earlier results do not exclude. A dot means that earlier results (the exponent bound of Chen, Xiang and Sehgal and the equal-factor theorem of Camion and Mann) exclude every group of that rank and order; these results also settle the orders $p^3$ and $p^5$. A dash means there is no such group. Rows of rank at most four contain no remaining group (Theorem~\ref{th:rank4}), and the rank-four square recurs at every order $p^{4s-1}$. Corollary~\ref{cor:twoorders} confines the remaining groups of ranks five and six to the orders $p^{4s-1}$ and $p^{4s+1}$ for each exponent $p^s$. The hollow square is $C_{p^2}^7\times C_p$. \texttt{code/status\_map.py} reproduces the counts.}\label{fig:status}
+{\small \New\ excluded by Theorems~\ref{th:rank4} to~\ref{th:rank6}\qquad \Prp\ by Proposition~\ref{prop:G}\qquad \Qmk\ by Proposition~\ref{prop:Q}\qquad \Opn\ by no result here\par}
+\caption{Non-elementary abelian $p$-groups of order $p^m$, $7\le m\le15$, by rank, for every prime $p\equiv3\pmod4$; each square, diamond or circle is one group that the earlier results do not exclude. A dot means that earlier results (the exponent bound of Chen, Xiang and Sehgal and the equal-factor theorem of Camion and Mann) exclude every group of that rank and order; these results also settle the orders $p^3$ and $p^5$. A dash means there is no such group. Rows of rank at most five contain no remaining group (Theorems~\ref{th:rank4} and~\ref{th:rank5b}), and the rank-four square recurs at every order $p^{4s-1}$. In rank six three groups remain in all (Theorem~\ref{th:rank6b}). The hollow square is $C_{p^2}^7\times C_p$. \texttt{code/status\_map.py} reproduces the counts.}\label{fig:status}
 \end{figure}
 
 \paragraph{Necessary conditions.} Salazar-Lazaro \cite{sl,slthesis} derived necessary conditions for generalized skew Hadamard difference sets, which include the case $p\equiv1\pmod4$, in the groups $C_{p^2}^{2\beta+1}\times C_p$ (Propositions~1.7, 9.1 and 9.2 of \cite{sl}), and left open whether elements of the group ring satisfying them exist \cite[p.~134]{slthesis}. For $\beta=1$ the group is $C_{p^2}^3\times C_p$ of order $p^7$, the case $s=2$ of Theorem~\ref{th:rank4}: for $p\equiv3\pmod4$ it contains no SHDS. We do not address whether his equations have integral solutions, the case $p\equiv1\pmod4$, or $\beta\ge2$.
@@ -137,13 +152,13 @@ remaining & \textbf{0} & 3 & 5 & 11 & 19\\
 
 \paragraph{The difference set repository.} Gordon's La Jolla Difference Set Repository \cite{gordon} lists difference sets with parameters $(2187,1093,546)$ as open in ten abelian groups of order $3^7$, among them $C_9^3\times C_3$ and $C_9^2\times C_3^3$. By Corollary~\ref{cor:p7} none of the ten contains a \emph{skew} one. The repository entries are for all difference sets with these parameters, so they stay open.
 
-\paragraph{Novelty.} The search for earlier work, which ran through 7 December 2026 and covered arXiv, Zenodo, OpenAlex, GitHub and the statements cited above, found no earlier statement of Theorems~\ref{th:rank4} to~\ref{th:rank6}, Proposition~\ref{prop:G} or Corollaries~\ref{cor:p7} and~\ref{cor:twoorders}. A search cannot show absence. The full texts of \cite{cxs}, \cite{johnsen} and \cite{cm} were not openly accessible at the time of writing. The survey of Jungnickel and Schmidt \cite{js} records the conjecture as open and states the exponent bound; it contains no rank result for skew Hadamard difference sets. The release repository records the searches.
+\paragraph{Novelty.} The search for earlier work, which ran through 7 December 2026 and covered arXiv, Zenodo, OpenAlex, GitHub and the statements cited above, found no earlier statement of Theorems~\ref{th:rank4} to~\ref{th:rank6}, Proposition~\ref{prop:G} or Corollaries~\ref{cor:p7} and~\ref{cor:twoorders}. A search cannot show absence. The full texts of \cite{cxs}, \cite{johnsen} and \cite{cm} were not openly accessible at the time of writing. The survey of Jungnickel and Schmidt \cite{js} records the conjecture as open and states the exponent bound; it contains no rank result for skew Hadamard difference sets. A further search through 9 December 2026, which also covered aiXiv and Hexagon, found no earlier statement of Proposition~\ref{prop:Q}, Corollaries~\ref{cor:R4} and~\ref{cor:family2} or Theorems~\ref{th:rank5b} and~\ref{th:rank6b}. The release repository records the searches.
 
 \subsection{Method}
 
 The proofs use the following description of an SHDS, which restates known facts in a form suited to our arguments (Section~\ref{sec:model}). Let $G$ be an abelian $p$-group of order $p^{2\alpha+1}$ with an SHDS $D$, and let $f=1_{-D}-1_D$. Every nontrivial character $\chi$ has $\hat f(\chi)=\varepsilon_\chi p^{\alpha}g$ for a sign $\varepsilon_\chi=\pm1$ and a quadratic Gauss sum $g$ with $g^2=-p$, and Galois conjugation gives $\varepsilon_{\chi^u}=\leg{u}\varepsilon_\chi$. So there is one sign for each cyclic subgroup of the character group. Fourier inversion writes $f$ as a combination of Legendre symbols of the characters of order $p$, which live on the quotient $G/pG\cong\F_p^r$, plus terms from characters of larger order. Sums of $f$ over subgroups $U\le G$ are integers, and this gives congruences modulo $p$ on the sums of order-$p$ terms over the characters trivial on $U$ (Lemma~\ref{lem:R}). Section~\ref{sec:count} turns these congruences and Parseval's identity into a counting contradiction in two cases: no subspace of codimension one or two is allowed (that is, satisfies the hypothesis of Lemma~\ref{lem:R}), and an allowed one of codimension three forces all the sums to be $\pm p$. This already gives the bound $a_1+a_2\le\alpha+1$ on the two largest cyclic factors.
 
-For Theorems~\ref{th:rank4}, \ref{th:rank5} and~\ref{th:rank6} we use Euler's criterion $\leg{t}\equiv t^{(p-1)/2}\pmod p$ to turn the congruences into linear equations on the coefficients of the signs, viewed as a polynomial over $\F_p$ in the coordinates of the character group (Section~\ref{sec:poly}). They kill monomials of high degree, and then the sum of the squared signs, which equals $p^r-1\equiv-1\pmod p$, has no pair of monomials that can contribute to it. In rank six some monomials of high degree survive; we then use every coefficient of the congruences rather than the top one, and a bookkeeping of the surviving monomials gives a criterion in every rank (Proposition~\ref{prop:G}). For Theorem~\ref{th:family}, Parseval's identity, divisibility and a count of orbits under multiplication by $1+p\Z$ force the order-$p$ sum to equal $\pm p^s$ off a subspace, and a final count gives an integer whose square is $p^{2s-1}$ (Section~\ref{sec:family}). Section~\ref{sec:p7} assembles Corollary~\ref{cor:p7}, Section~\ref{sec:open} lists what remains, and the Role of AI section describes the use of AI.
+For Theorems~\ref{th:rank4}, \ref{th:rank5} and~\ref{th:rank6} we use Euler's criterion $\leg{t}\equiv t^{(p-1)/2}\pmod p$ to turn the congruences into linear equations on the coefficients of the signs, viewed as a polynomial over $\F_p$ in the coordinates of the character group (Section~\ref{sec:poly}). They kill monomials of high degree, and then the sum of the squared signs, which equals $p^r-1\equiv-1\pmod p$, has no pair of monomials that can contribute to it. In rank six some monomials of high degree survive; we then use every coefficient of the congruences rather than the top one, and a bookkeeping of the surviving monomials gives a criterion in every rank (Proposition~\ref{prop:G}). The same criterion applies to the signs on the characters that are trivial on a set of cyclic factors of small total order, with the remaining factors in place of $G$ (Proposition~\ref{prop:Q}); with the exponent bound and the equal-factor theorem, respectively, this gives Theorems~\ref{th:rank5b} and~\ref{th:rank6b}. For Theorem~\ref{th:family}, Parseval's identity, divisibility and a count of orbits under multiplication by $1+p\Z$ force the order-$p$ sum to equal $\pm p^s$ off a subspace, and a final count gives an integer whose square is $p^{2s-1}$ (Section~\ref{sec:family}). Section~\ref{sec:p7} assembles Corollary~\ref{cor:p7}, Section~\ref{sec:open} lists what remains, and the Role of AI section describes the use of AI.
 
 \section{The sign model}\label{sec:model}
 
@@ -404,7 +419,89 @@ Let $G$ have rank $r\le6$, exponent $p^s$ with $s\ge2$, order $p^m$, and an SHDS
 \end{proof}
 
 \begin{remark}\label{rem:rank6check}
-For $p=3$ the solution spaces of the congruences of Lemma~\ref{lem:R} for the five groups of Theorem~\ref{th:rank6} were computed exactly with \texttt{code/poly\_screen.py}, and those of the four groups of order $3^{15}$ again with an independently written program, \texttt{code/f3\_isotropy.py}. All five are totally isotropic, as Proposition~\ref{prop:G} predicts, and the controls $C_{p^4}^2\times C_{p^3}\times C_{p^2}\times C_p^2$, $C_{p^3}^3\times C_{p^2}\times C_p^2$, $C_{p^3}^2\times C_{p^2}^3\times C_p$, $C_{p^2}^3\times C_p^3$ and $C_{p^3}^2\times C_{p^2}\times C_p^3$ are not.
+For $p=3$ the solution spaces of the congruences of Lemma~\ref{lem:R} for the five groups of Theorem~\ref{th:rank6} were computed exactly with \texttt{code/poly\_screen.py}, and those of the four groups of order $3^{15}$ again with an independently written program, \texttt{code/f3\_isotropy.py}. All five are totally isotropic, as Proposition~\ref{prop:G} predicts, and the controls $C_{p^4}^2\times C_{p^3}\times C_{p^2}\times C_p^2$, $C_{p^3}^3\times C_{p^2}\times C_p^2$, $C_{p^3}^2\times C_{p^2}^3\times C_p$, $C_{p^2}^3\times C_p^3$ and $C_{p^3}^2\times C_{p^2}\times C_p^3$ are not. The first two are nevertheless excluded by Proposition~\ref{prop:Q} (Remark~\ref{rem:Qiso}).
+\end{remark}
+
+\subsection{Coordinate quotients and Theorems~\ref{th:rank5b} and~\ref{th:rank6b}}\label{sec:quot}
+
+For $S\subseteq\{1,\dots,r\}$ let $C=\{1,\dots,r\}\setminus S$, $r'=|C|$, $w(S)=\sum_{i\in S}a_i$, and $a_C=(a_i)_{i\in C}$ in nonincreasing order. The weight is subadditive, $w(V+V')\le w(V)+w(V')$, because each $\dim\pi_k$ is; and $w(X_S)\le w(S)$, because $X_S$ is spanned by the $\bar e_i$, $i\in S$, of levels $a_i$.
+
+\begin{proposition}[quotient criterion]\label{prop:Q}
+Let $p\equiv3\pmod4$ and let $G$ be an abelian $p$-group of rank $r$ and order $p^{2\alpha+1}$ with $\alpha\ge1$. Suppose that there are a set $S\subseteq\{1,\dots,r\}$ with $w(S)\le\alpha-1$ and a set $I\subseteq C$ such that conditions (T) and (P) of Proposition~\ref{prop:G} hold for the data $(a_C,\alpha-w(S),r',I)$ in place of $(a,\alpha,r,I)$. Then $G$ contains no skew Hadamard difference set.
+\end{proposition}
+
+For $S=\emptyset$ this is Proposition~\ref{prop:G}.
+
+\begin{proof}
+Suppose $G$ has an SHDS. Since $w(\{1,\dots,r\})=2\alpha+1>\alpha-1$, $C\neq\emptyset$, so $r'\ge1$. Put $\alpha'=\alpha-w(S)\ge1$. Identify $\{y\in\bG^*:y_S=0\}=X_S^\perp$ with $\F_p^{C}=\F_p^{r'}$ and let $\varepsilon'$ be the restriction of $\varepsilon$ to it. Then $\varepsilon'(0)=0$, $\varepsilon'(z)=\pm1$ for $z\neq0$, and $\varepsilon'(tz)=\leg t\varepsilon'(z)$ for $t\in\F_p^*$.
+
+Weights of subspaces of $X_C$ are computed with the flag $T_k\cap X_C=\mathrm{span}\{\bar e_i:i\in C,\ a_i\le k\}$, the flag of the parts $a_C$, since $V'\cap T_{k-1}=V'\cap(T_{k-1}\cap X_C)$ for $V'\le X_C$. Hence Lemma~\ref{lem:W} holds inside $X_C$ with $a_C$ in place of $a$: if $v_1,\dots,v_u\in X_C$ and $l_1,\dots,l_j\in X_I$, the span has weight at most $t_u(a_C)+t_j(a_I)$. Let $V'\le X_C$ with $w(V')\le\alpha'-1$ and $V=X_S+V'$. Then $w(V)\le w(S)+w(V')\le\alpha-1$, and $V^\perp=\{y:y_S=0,\ y_C\in V'^\perp\}$, where $V'^\perp$ is the annihilator in $\F_p^{C}$. Lemma~\ref{lem:P1} for $V$, with $\beta$ supported on $C$, gives
+\[ \sum_{z\in V'^\perp}\varepsilon'(z)z^\beta=0\qquad(\beta\in\Z_{\ge0}^{C},\ |\beta|=d). \]
+
+So $\varepsilon'$ on $\F_p^{r'}$, with the parts $a_C$ and the budget $\alpha'$, has every property used in Section~\ref{sec:poly}: Lemma~\ref{lem:P1} for subspaces of $X_C$ of weight at most $\alpha'-1$ (just shown); Lemma~\ref{lem:P2} with layers $c\in\{0,\dots,r'-1\}$ (its proof uses only $\varepsilon'(tz)=t^d\varepsilon'(z)$); Lemma~\ref{lem:P3} on $\F_p^{r'}$, with sign $(-1)^{r'}$; Lemma~\ref{lem:P5}, since $\sum_{z\in\F_p^{r'}}\varepsilon'(z)^2=p^{r'}-1\equiv-1$; and Lemma~\ref{lem:M} for $I_j\subseteq C$, since $1_{V'^\perp}(z)=\prod_j(1-(v_j\cdot z)^{2d})$ on $\F_p^{r'}$. The proof of Proposition~\ref{prop:G} uses nothing else about $\varepsilon$, $a$, $\alpha$ and $r$: Step~0 uses only the definitions of $U_c$, $h$, $c_0$ and the monotonicity of $t_u$; Step~1 uses Lemmas~\ref{lem:W}, \ref{lem:M} and~\ref{lem:P2} and the identity~($\ast$), which comes from Lemma~\ref{lem:P3}; Step~2 uses Lemmas~\ref{lem:P3} and~\ref{lem:P5}, (T) and (P). In particular it never uses $\sum_ia_i=2\alpha+1$, which fails for $(a_C,\alpha')$. Running it for $\varepsilon'$ with $(a_C,\alpha',r',I)$ gives $\sum_z\varepsilon'(z)^2=0\neq-1$, a contradiction.
+\end{proof}
+
+\begin{remark}\label{rem:Qdata}
+In the restricted run the data enter as follows: $U_c=\max\{u\le c:t_u(a_C)+t_{c-u}(a_I)\le\alpha'-1\}$ and $h\le r'-1$; Step~0 uses $t_c(a_C)\le t_{c_0}(a_C)\le\alpha'-1$; Step~1 uses $u$ copies of $X_C$ and $j$ copies of $X_I$, of weight at most $t_u(a_C)+t_j(a_I)\le\alpha'-1$, and $|2d\mathbf1-e|=(2c+1)d$ for $e$ of layer $c$, $|e|=(2r'-1-2c)d$; Step~2 uses $|e+e'|=2dr'+2dn$ with $n=r'-1-c-c'$, and (T), (P) with $r'$ and $k=|I|$. Only subadditivity of $w$ is used, and only for $X_S+V'$ with $V'\le X_C$.
+\end{remark}
+
+\begin{remark}\label{rem:Qiso}
+Remark~\ref{rem:rank6check} lists $C_{p^4}^2\times C_{p^3}\times C_{p^2}\times C_p^2$ and $C_{p^3}^3\times C_{p^2}\times C_p^2$ among the groups whose full solution space $K$ of the congruences at $p=3$ is not totally isotropic for $q(\varepsilon)=\sum_{\Pj(\bG^*)}\varepsilon^2$. Corollary~\ref{cor:R4} below excludes both, with $S$ the two factors $C_p$. There is no conflict. The restricted argument uses fewer congruences, but it evaluates a different quadratic form, $q_S(\varepsilon)=\sum_{\Pj(X_S^\perp)}\varepsilon^2$, which a genuine sign function also forces to be nonzero modulo $p$; it shows that $q_S$ vanishes on $K$, while $q$ does not. For $p=3$ the congruences used involve only the $40$ lines of $X_S^\perp\cong\F_3^4$; their solution space has dimension $20$ and is totally isotropic for $q_S$.
+\end{remark}
+
+\begin{corollary}[rank-four quotients]\label{cor:R4}
+Let $p\equiv3\pmod4$ and let $G$ have rank $r\ge4$ and order $p^{2\alpha+1}$. If $a_1+a_5+\dots+a_r\le\alpha-1$, equivalently $a_2+a_3+a_4\ge\alpha+2$, then $G$ contains no skew Hadamard difference set.
+\end{corollary}
+
+\begin{proof}
+Take $S=\{5,\dots,r\}$ and $I=\emptyset$, so $r'=4$, $a_C=(a_1,\dots,a_4)$ and $\alpha'=\alpha-w(S)\ge a_1+1\ge2$. With $I=\emptyset$, $u=0$ is admissible for every $c$, so $h=3$; and $t_1(a_C)=a_1\le\alpha'-1$ gives $U_1=1$, so $c_0\ge1$. Then $c_0+h+2\ge6\ge4$, which is (T), and (P) is vacuous, since $c>c_0$ forces $c+c'\ge4>r'-1$. Proposition~\ref{prop:Q} applies.
+\end{proof}
+
+For $r=4$ this is the case $a_1\le\alpha-1$ of Theorem~\ref{th:rank4}. In general its proof is the rank-four argument of Section~\ref{sec:thm1} run on $X_S^\perp$. For $r=5$ the condition is $a_1+a_5\le\alpha-1$, which the condition $a_1+a_4\le\alpha-1$ of Theorem~\ref{th:rank5} implies.
+
+\begin{proof}[Proof of Theorem~\ref{th:rank5b}]
+An SHDS needs $|G|=p^m\equiv3\pmod4$, so $p\equiv3\pmod4$ and $m=2\alpha+1$ is odd; as $m\ge5$, $\alpha\ge2$. Let the exponent be $p^s$. If $s=1$, then $G\cong C_p^5$. Let $s\ge2$, so $a_1=s$. By Corollary~\ref{cor:R4}, $a_1+a_5\ge\alpha$, that is, $a_5\ge\alpha-s$. The exponent bound of Chen, Xiang and Sehgal gives $m\ge4s-1$, that is, $\alpha\ge2s-1$, so $a_5\ge s-1$. If $a_5=s$, then $G=C_{p^s}^5$, $2\alpha=5s-1$, and $2s=a_1+a_5\ge\alpha$ gives $4s\ge5s-1$, so $s\le1$, a contradiction. So $a_5=s-1$. Then $\alpha\le a_1+a_5=2s-1$, so $\alpha=2s-1$, $m=4s-1$, and $a_2+a_3+a_4=m-a_1-a_5=2s$ with each $a_i\in\{s-1,s\}$. If $n$ of them equal $s$, then $3(s-1)+n=2s$, so $n=3-s$ and $s\le3$. For $s=2$, $n=1$ and $G=C_{p^2}^2\times C_p^3$, which Theorem~\ref{th:family} excludes. For $s=3$, $n=0$ and $G=C_{p^3}\times C_{p^2}^4$, with $\alpha=5$. Apply Proposition~\ref{prop:G} with $I=\{2,3,4,5\}$: $U_1=1$, since $t_1(a)=3\le4$; $U_2=0$, since $t_2(a)=5$ and $t_1(a)+t_1(a_I)=5$ exceed $4$ while $t_2(a_I)=4$ does not; $U_3$ is undefined, since $t_3(a_I)=6>4$. So $c_0=1$ and $h=2$; (T) reads $1+2+2\ge5$, and (P) asks only $U_2+U_2\ge r-1-k=0$.
+\end{proof}
+
+The equal-factor theorem gives a second proof, without the exponent bound. With $a_1=a_2=s$, the inequality $a_1+a_5\ge\alpha$ reads $2s+2a_5\ge2\alpha=2s+a_3+a_4+a_5-1$, that is, $a_3+a_4\le a_5+1$. As $a_3\ge a_4\ge a_5\ge1$, this forces $a_3=a_4=a_5=1$, so $G\cong C_{p^s}^2\times C_p^3$ with $\alpha=s+1$; Proposition~\ref{prop:R2} gives $2s\le s+2$, so $s=2$, and Theorem~\ref{th:family} excludes $C_{p^2}^2\times C_p^3$.
+
+\begin{corollary}\label{cor:family2}
+For every $k\ge2$ and every prime $p$, the group $C_{p^2}^k\times C_p$ contains no skew Hadamard difference set.
+\end{corollary}
+
+\begin{proof}
+Its order $p^{2k+1}$ is $\equiv3\pmod4$ only if $p\equiv3\pmod4$; then $\alpha=k$, $a=(2^k,1)$, $r=k+1$. Use $I=\emptyset$.
+
+$k$ odd, $S=\emptyset$ (Proposition~\ref{prop:G}): $t_u(a)=2u$ for $u\le k$, so $U_c=\min(c,q)$ with $q=(k-1)/2$, $c_0=q$, $h=k$. (T): $q+k+2\ge k+1$. (P) is vacuous: $c,c'\ge q+1$ gives $c+c'\ge k+1>r-1$.
+
+$k$ even, $S=\{k+1\}$ (the factor $C_p$): $w(S)=1\le k-1$, $\alpha'=k-1$, $a_C=(2^k)$, $r'=k$. Now $U_c=\min(c,q')$ with $q'=(k-2)/2$, $c_0=q'$, $h=k-1$. (T): $q'+k+1\ge k$. (P) is vacuous: $c,c'\ge k/2$ gives $c+c'\ge k>r'-1$. Proposition~\ref{prop:Q} applies.
+\end{proof}
+
+For $k=2,3$ the groups have rank at most four, and $k=5$ is Theorem~\ref{th:rank6}(a). With $I=\emptyset$, for $k$ odd the choice $S=\{k+1\}$ fails, and for $k$ even the choice $S=\emptyset$ fails, at (P) with $c=c'=(k-1)/2$ and $c=c'=k/2$ respectively.
+
+\begin{proof}[Proof of Theorem~\ref{th:rank6b}]
+Ranks at most four are Theorem~\ref{th:rank4} and rank five is Theorem~\ref{th:rank5b}. Let $G$ have rank six, an SHDS, order $p^m$ and exponent $p^s$. Then $p\equiv3\pmod4$ and $m=2\alpha+1$ is odd, so $s\ge2$ (the group $C_p^6$ has even $m$). By the equal-factor theorem $a_1=a_2=s$; Proposition~\ref{prop:R2} gives $m\ge4s-1$ (Remark~\ref{rem:cxs}), and if $m\ge4s+3$, Theorem~\ref{th:rank6}(a) applies. So $m=4s\mp1$, $\alpha-s\in\{s-1,s\}$, and $a_3+a_4+a_5+a_6=2(\alpha-s)+1$.
+
+If $a_5+a_6\le\alpha-1-s$, Corollary~\ref{cor:R4} applies. Otherwise $a_5+a_6\ge\alpha-s$; since $a_5+a_6\le a_3+a_4$ and the four parts sum to $2(\alpha-s)+1$, we get $a_5+a_6=\alpha-s$ and $a_3+a_4=\alpha-s+1$. Then $(a_3-a_5)+(a_4-a_6)=1$ with both terms nonnegative, and $a_3\ge a_4\ge a_5\ge a_6$ leaves $(a_3,a_4,a_5,a_6)=(x,x,x,x-1)$ with $2x-1=\alpha-s$, or $(x+1,x,x,x)$ with $2x=\alpha-s$. Writing $s=2t$ or $s=2t+1$, the four cases are
+\begin{center}
+\begin{tabular}{lllll}
+\toprule
+& $m$ & $(a_3,a_4,a_5,a_6)$ & $a_1+a_3\le\alpha-1$ & $a_3+a_4+a_5\le\alpha-1$\\
+\midrule
+$s=2t$ & $4s-1$ & $(t,t,t,t-1)$ & $3t\le4t-2$ & $3t\le4t-2$\\
+$s=2t$ & $4s+1$ & $(t+1,t,t,t)$ & $3t+1\le4t-1$ & $3t+1\le4t-1$\\
+$s=2t+1$ & $4s-1$ & $(t+1,t,t,t)$ & $3t+2\le4t$ & $3t+1\le4t$\\
+$s=2t+1$ & $4s+1$ & $(t+1,t+1,t+1,t)$ & $3t+2\le4t+1$ & $3t+3\le4t+1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The last two columns are the conditions of Theorem~\ref{th:rank6}(c), and they hold for $t\ge2$. For $t=1$ the first case has $a_6=0$ and gives no group of rank six, and the other three give $C_{p^2}^3\times C_p^3$, $C_{p^3}^2\times C_{p^2}\times C_p^3$ and $C_{p^3}^2\times C_{p^2}^3\times C_p$.
+\end{proof}
+
+In terms of Proposition~\ref{prop:Q}, the choices are $(S,I)=(\emptyset,\emptyset)$ for Theorem~\ref{th:rank6}(a), $(\{5,6\},\emptyset)$ for Corollary~\ref{cor:R4} and $(\emptyset,\{3,4,5,6\})$ for Theorem~\ref{th:rank6}(c). Proposition~\ref{prop:Q} applies to none of the three groups left, for any $S$ and $I$ (a finite check, \texttt{code/status\_map.py}). Theorem~\ref{th:rank6b} depends on the equal-factor theorem of Camion and Mann, and Corollary~\ref{cor:twoorders} on the exponent bound of Chen, Xiang and Sehgal; Theorem~\ref{th:rank5b} needs one of the two. No other result of this paper depends on either.
+
+\begin{remark}\label{rem:Qcontrols}
+Proposition~\ref{prop:Q} excludes no elementary abelian group, as it must. For $a=(1^m)$, $m=2\alpha+1$, a set $S$ with $\sigma=|S|\le\alpha-1$ leaves $\alpha'=\alpha-\sigma$ and $r'=2\alpha'+1+\sigma$. Let $k=|I|$. Then $U_c=c$ exactly for $c\le\alpha'-1$, so $c_0=\alpha'-1$. If $k\ge\alpha'$, $U_{\alpha'}$ is undefined, $h=\alpha'-1$, and (T) fails: $2\alpha'<r'$. If $k\le\alpha'-1$, then $h=r'-1$ and $U_c=\alpha'-1-k$ for $c\ge\alpha'$; the pair $c=c'=\alpha'$ has $2\alpha'\le r'-1$, and (P) would need $2(\alpha'-1-k)\ge r'-1-k$, that is, $-2-k\ge\sigma$, which fails.
 \end{remark}
 
 \section{\texorpdfstring{The family $C_{p^s}^2\times C_p^{2s-1}$}{The family}}\label{sec:family}
@@ -465,9 +562,9 @@ The proof uses no result from the literature beyond Fourier inversion and the Ga
 \section{Open questions}\label{sec:open}
 
 \begin{enumerate}
-\item \emph{Order $p^{11}$, exponent $p^3$.} Of the five groups $C_{p^3}^3\times C_{p^2}$, $C_{p^3}^3\times C_p^2$, $C_{p^3}^2\times C_{p^2}^2\times C_p$, $C_{p^3}^2\times C_{p^2}\times C_p^3$, $C_{p^3}^2\times C_p^5$, Theorems~\ref{th:rank4}, \ref{th:rank5} and~\ref{th:family} settle the first, second and fifth. For the other two, $C_{p^3}^2\times C_{p^2}^2\times C_p$ and $C_{p^3}^2\times C_{p^2}\times C_p^3$, the congruences modulo $p$ of Lemma~\ref{lem:R} do not suffice for the methods of this paper: for $p=3$ we computed their solution space over $\F_3$ exactly, and in both groups it is not totally isotropic, so the argument of Section~\ref{sec:poly} gives no contradiction there. The counting argument of Section~\ref{sec:family} does not close either. A proof would presumably need congruences modulo $p^2$ that involve the signs of the characters of order $p^2$.
-\item \emph{Rank five in general.} Theorem~\ref{th:rank5} is a sufficient condition. Which abelian $p$-groups of rank five contain an SHDS, apart from $C_p^5$, is open beyond it.
-\item \emph{Higher rank.} Proposition~\ref{prop:G} is a sufficient condition in every rank. Whether it is also necessary for the congruences of Lemma~\ref{lem:R} to exclude a group is open. By Corollary~\ref{cor:twoorders}, in ranks at most six only the orders $p^{4s-1}$ and $p^{4s+1}$ remain for each exponent $p^s$; for the groups of those orders that the congruences do not exclude at $p=3$ (Remark~\ref{rem:rank6check} and item~1 above), a proof would presumably need congruences modulo $p^2$.
+\item \emph{Order $p^{11}$, exponent $p^3$.} Of the five groups $C_{p^3}^3\times C_{p^2}$, $C_{p^3}^3\times C_p^2$, $C_{p^3}^2\times C_{p^2}^2\times C_p$, $C_{p^3}^2\times C_{p^2}\times C_p^3$, $C_{p^3}^2\times C_p^5$, Theorems~\ref{th:rank4}, \ref{th:rank5}, \ref{th:rank5b} and~\ref{th:family} settle all but $C_{p^3}^2\times C_{p^2}\times C_p^3$. For that group Proposition~\ref{prop:Q} applies for no $S$ and $I$, and for $p=3$ the solution space $K$ over $\F_3$ of the congruences modulo $p$ of Lemma~\ref{lem:R} is not totally isotropic for $q$. As Remark~\ref{rem:Qiso} shows, this does not decide whether those congruences exclude the group: the sum of $\varepsilon^2$ over the lines of any subspace $W$ of $\bG^*$ is also nonzero modulo $p$ for a genuine sign function, and we have not checked whether such a form vanishes on $K$. The counting argument of Section~\ref{sec:family} does not close either. A proof would presumably need congruences modulo $p^2$ that involve the signs of the characters of order $p^2$.
+\item \emph{Rank six.} Theorem~\ref{th:rank6b} leaves $C_{p^2}^3\times C_p^3$, $C_{p^3}^2\times C_{p^2}\times C_p^3$ and $C_{p^3}^2\times C_{p^2}^3\times C_p$, and its proof uses the equal-factor theorem. Without that theorem, the exponent bound and Proposition~\ref{prop:Q} leave further groups of rank six, for example $C_{p^3}\times C_{p^2}^3\times C_p^2$ of order $p^{11}$.
+\item \emph{Higher rank.} Proposition~\ref{prop:Q} is a sufficient condition in every rank, and it excludes groups that Proposition~\ref{prop:G} does not. Whether the congruences of Lemma~\ref{lem:R}, taken together, exclude any group that Proposition~\ref{prop:Q} does not is open. The smallest group of rank at least seven that remains is $C_{p^2}^2\times C_p^5$, of order $p^9$.
 \item \emph{The conjecture.} Whether any abelian group other than $C_p^m$ contains an SHDS remains open.
 \end{enumerate}
 

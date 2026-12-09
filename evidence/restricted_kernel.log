@@ -1,0 +1,45 @@
+== A. Positive control: Paley sign functions (real SHDS) ==
+Paley C_3^3: max |eps - sign| = 2.31e-16, sign-model (b) failures = 0
+a=(1, 1, 1), S=(), p=3, alpha=1, alpha_p=1, rp=3, N=13, allowed=1, additivity_failures=0, kernel_dim=10, kernel_ok=True, gram_rank=7, eps_in_kernel=True -> not isotropic   # Paley eps restricted must lie in the kernel; then B'(eps,eps) = p^r' - 1 = -1 != 0
+Paley C_3^5: max |eps - sign| = 7.66e-16, sign-model (b) failures = 0
+a=(1, 1, 1, 1, 1), S=(), p=3, alpha=2, alpha_p=2, rp=5, N=121, allowed=122, additivity_failures=0, eps_in_kernel=True   # Paley eps restricted must lie in the kernel; then B'(eps,eps) = p^r' - 1 = -1 != 0
+a=(1, 1, 1, 1, 1), S=(0,), p=3, alpha=2, alpha_p=1, rp=4, N=40, allowed=1, additivity_failures=0, kernel_dim=36, kernel_ok=True, gram_rank=32, eps_in_kernel=True -> not isotropic   # Paley eps restricted must lie in the kernel; then B'(eps,eps) = p^r' - 1 = -1 != 0
+Paley C_7^3: max |eps - sign| = 5.78e-16, sign-model (b) failures = 0
+a=(1, 1, 1), S=(), p=7, alpha=1, alpha_p=1, rp=3, N=57, allowed=1, additivity_failures=0, eps_in_kernel=True   # Paley eps restricted must lie in the kernel; then B'(eps,eps) = p^r' - 1 = -1 != 0
+Paley C_3^7: max |eps - sign| = 9.39e-16, sign-model (b) failures = 0
+a=(1, 1, 1, 1, 1, 1, 1), S=(0,), p=3, alpha=3, alpha_p=2, rp=6, N=364, allowed=365, additivity_failures=0, eps_in_kernel=True   # Paley eps restricted must lie in the kernel; then B'(eps,eps) = p^r' - 1 = -1 != 0
+a=(1, 1, 1, 1, 1, 1, 1), S=(0, 1), p=3, alpha=3, alpha_p=1, rp=5, N=121, allowed=1, additivity_failures=0, eps_in_kernel=True   # Paley eps restricted must lie in the kernel; then B'(eps,eps) = p^r' - 1 = -1 != 0
+
+== A2. w(V0 + V') = w(S) + w_{a_C}(V') for ALL subspaces V' of F_3^C (weight from the definition) ==
+   a=(3, 3, 2, 2, 1), S=(4,): 212 subspaces, additivity failures = 0
+   a=(4, 4, 3, 2, 1, 1), S=(4, 5): 212 subspaces, additivity failures = 0
+   a=(3, 3, 2, 2, 1), S=(0,): 212 subspaces, additivity failures = 0
+   a=(4, 3, 2, 2, 1), S=(1, 3): 28 subspaces, additivity failures = 0
+   contrast, non-coordinate V0 = span(e1+e5) (weight 3) in (3, 3, 2, 2, 1): additivity fails for 0 V' (e.g. None); subadditivity lhs <= rhs violated: 0
+
+== B. Independent reproduction of v0.1.0 full kernels (S = empty), p = 3 ==
+a=(2, 2, 2, 1), S=(), p=3, alpha=3, alpha_p=3, rp=4, N=40, allowed=41, additivity_failures=0, kernel_dim=20, kernel_ok=True, gram_rank=0 -> ISOTROPIC   # v0.1.0 log: dim 20, Gram rank 0
+a=(1, 1, 1, 1, 1), S=(), p=3, alpha=2, alpha_p=2, rp=5, N=121, allowed=122, additivity_failures=0, kernel_dim=86, kernel_ok=True, gram_rank=51 -> not isotropic   # v0.1.0 log: dim 86, Gram rank 51
+a=(3, 3, 3, 1, 1), S=(), p=3, alpha=5, alpha_p=5, rp=5, N=121, allowed=279, additivity_failures=0, kernel_dim=50, kernel_ok=True, gram_rank=0 -> ISOTROPIC   # v0.1.0 log: dim 50, Gram rank 0
+a=(3, 3, 2, 2, 1), S=(), p=3, alpha=5, alpha_p=5, rp=5, N=121, allowed=171, additivity_failures=0, kernel_dim=63, kernel_ok=True, gram_rank=9 -> not isotropic   # v0.1.0 log: dim 63, Gram rank 9 (Open question 1 group)
+   Corollary 3: full kernel K of (3,3,2,2,1), quadratic form summed over {y_5=0} only: Gram rank = 0 (Corollary 3 predicts 0; summed over all of F_3^5 it is 9)
+
+== C. Restricted kernels where Proposition 5.12 applies (prediction: ISOTROPIC), p = 3 ==
+a=(2, 2, 2, 2, 1), S=(4,), p=3, alpha=4, alpha_p=3, rp=4, N=40, allowed=41, additivity_failures=0, kernel_dim=20, kernel_ok=True, gram_rank=0 -> ISOTROPIC   # Corollary 3: a1+a5 = 3 <= alpha-1 = 3
+a=(3, 3, 2, 2, 1), S=(4,), p=3, alpha=5, alpha_p=4, rp=4, N=40, allowed=41, additivity_failures=0, kernel_dim=20, kernel_ok=True, gram_rank=0 -> ISOTROPIC   # Corollary 3: order-p^11 group left open by version 0.1.0
+a=(3, 3, 3, 3, 1), S=(4,), p=3, alpha=6, alpha_p=5, rp=4, N=40, allowed=41, additivity_failures=0, kernel_dim=20, kernel_ok=True, gram_rank=0 -> ISOTROPIC   # Corollary 3
+a=(3, 3, 3, 2, 1, 1), S=(4, 5), p=3, alpha=6, alpha_p=4, rp=4, N=40, allowed=41, additivity_failures=0, kernel_dim=20, kernel_ok=True, gram_rank=0 -> ISOTROPIC   # Remark 5.14
+a=(4, 4, 3, 2, 1, 1), S=(4, 5), p=3, alpha=7, alpha_p=5, rp=4, N=40, allowed=41, additivity_failures=0, kernel_dim=20, kernel_ok=True, gram_rank=0 -> ISOTROPIC   # Remark 5.14
+a=(4, 4, 3, 3, 2, 1), S=(4, 5), p=3, alpha=8, alpha_p=5, rp=4, N=40, allowed=41, additivity_failures=0, kernel_dim=20, kernel_ok=True, gram_rank=0 -> ISOTROPIC   # S = parts (2,1)
+a=(4, 4, 4, 2, 2, 1), S=(5,), p=3, alpha=8, alpha_p=7, rp=5, N=121, allowed=279, additivity_failures=0, kernel_dim=50, kernel_ok=True, gram_rank=0 -> ISOTROPIC   # S = part 1, needs I = parts (2,2), r' = 5
+
+== D. Restricted kernels where Proposition 5.12 does NOT apply (information only), p = 3 ==
+a=(3, 3, 2, 2, 2, 1), S=(5,), p=3, alpha=6, alpha_p=5, rp=5, N=121, allowed=135, additivity_failures=0, kernel_dim=71, kernel_ok=True, gram_rank=21 -> not isotropic   # Remark 5.11 control
+a=(3, 3, 2, 2, 2, 1), S=(4, 5), p=3, alpha=6, alpha_p=3, rp=4, N=40, allowed=5, additivity_failures=0, kernel_dim=28, kernel_ok=True, gram_rank=16 -> not isotropic   # Remark 5.11 control
+a=(2, 2, 2, 1, 1, 1), S=(5,), p=3, alpha=4, alpha_p=3, rp=5, N=121, allowed=123, additivity_failures=0, kernel_dim=83, kernel_ok=True, gram_rank=45 -> not isotropic   # Remark 5.11 control
+a=(2, 2, 2, 1, 1, 1), S=(4, 5), p=3, alpha=4, alpha_p=2, rp=4, N=40, allowed=2, additivity_failures=0, kernel_dim=33, kernel_ok=True, gram_rank=26 -> not isotropic   # Remark 5.11 control
+a=(3, 3, 2, 1, 1, 1), S=(5,), p=3, alpha=5, alpha_p=4, rp=5, N=121, allowed=135, additivity_failures=0, kernel_dim=71, kernel_ok=True, gram_rank=21 -> not isotropic   # Remark 5.11 control
+a=(3, 3, 2, 1, 1, 1), S=(3, 4, 5), p=3, alpha=5, alpha_p=2, rp=3, N=13, allowed=1, additivity_failures=0, kernel_dim=10, kernel_ok=True, gram_rank=7 -> not isotropic   # Remark 5.11 control, r' = 3
+
+== E. p = 7: (2,2,2,2,1), S = {5} (prediction: ISOTROPIC) ==
+a=(2, 2, 2, 2, 1), S=(4,), p=7, alpha=4, alpha_p=3, rp=4, N=400, allowed=401, additivity_failures=0, kernel_dim=200, kernel_ok=True, gram_rank=0 -> ISOTROPIC   # Corollary 3 at p = 7

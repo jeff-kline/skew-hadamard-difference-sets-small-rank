@@ -2,14 +2,12 @@ cff-version: 1.2.0
 message: "Please cite the version DOI of the release you use."
 title: "Skew Hadamard difference sets in abelian groups of small rank"
 type: software
-version: 0.1.0
+version: 0.2.0
 authors:
   - family-names: Kline
     given-names: Jeffery
 license: GPL-3.0-only
 repository-code: "https://github.com/jeff-kline/skew-hadamard-difference-sets-small-rank"
-date-released: 2026-12-08
-doi: "10.5281/zenodo.24973196"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24973196"
@@ -24,19 +22,22 @@ abstract: >-
   Paley's construction gives one in every elementary abelian group of order p^m
   with p = 3 mod 4 and m odd, and it has been conjectured since at least 1997
   that no other abelian group contains one. The paper proves that the only
-  abelian p-groups of rank at most four that contain one are C_p and C_p^3; that
-  for every s >= 2 and every prime p = 3 mod 4 the group C_{p^s}^2 x C_p^{2s-1}
-  contains none; and that every abelian group of order p^7 that contains one is
-  elementary abelian. Criteria in ranks five and six exclude infinitely many
-  further groups, among them C_{p^s}^3 x C_{p^t}^2 for every odd s >= 3 and 1 <=
-  t <= s; with the known exponent bound they show that an abelian p-group of
-  rank at most six and exponent p^s, s >= 2, that contains one has order
-  p^{4s-1} or p^{4s+1}. The proofs express the function that is 1 on -D, -1 on D
-  and 0 at 0 through Legendre symbols on G/pG, with one sign for each cyclic
-  subgroup of the character group, and use the congruences that integrality
-  imposes on these signs: in ranks four to six they become linear conditions on
-  a polynomial over F_p, and for the family divisibility and Parseval's identity
-  lead to an integer whose square is p^{2s-1}.
+  abelian p-groups of rank at most five that contain one are C_p, C_p^3 and
+  C_p^5 (in rank five the proof uses the exponent bound of Chen, Xiang and
+  Sehgal); that for every s >= 2 and every prime p = 3 mod 4 the group
+  C_{p^s}^2 x C_p^{2s-1} contains none; and that every abelian group of order
+  p^7 that contains one is elementary abelian. A non-elementary abelian p-group
+  of rank six that contains one is C_{p^2}^3 x C_p^3, C_{p^3}^2 x C_{p^2} x
+  C_p^3 or C_{p^3}^2 x C_{p^2}^3 x C_p; this result uses the equal-factor
+  theorem of Camion and Mann. A criterion in every rank also excludes
+  C_{p^2}^k x C_p for every k >= 2. The proofs express the function that is 1
+  on -D, -1 on D and 0 at 0 through Legendre symbols on G/pG, with one sign for
+  each cyclic subgroup of the character group, and use the congruences that
+  integrality imposes on these signs: in ranks four to six they become linear
+  conditions on a polynomial over F_p, also for the signs of the characters
+  that are trivial on some of the cyclic factors, and for the family
+  divisibility and Parseval's identity lead to an integer whose square is
+  p^{2s-1}.
 keywords:
   - difference-sets
   - skew-hadamard-difference-sets

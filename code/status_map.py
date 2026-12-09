@@ -11,6 +11,10 @@ Classes, in this order of precedence:
   T  excluded by Theorems 1-4 of the paper, and not by E;
   P  excluded by Proposition 5.10 (conditions (T) and (P) for some I), and by
      neither E nor T;
+  Q  excluded by Proposition 5.12 (Proposition 5.10 applied to the parts outside
+     a nonempty set S of factors with w(S) <= alpha - 1, budget alpha - w(S)),
+     and by none of E, T, P; this class contains the groups that Theorems 5 and 6
+     and Corollaries 3 and 4 exclude in addition to Theorems 1-4;
   O  excluded by none of these.
 The conditions do not involve p, so the counts hold for every p = 3 mod 4.
 """
@@ -96,6 +100,42 @@ def prop_510(a, m):
     return False
 
 
+def _multisets(cnt):
+    keys = sorted(cnt)
+    out = [{}]
+    for k in keys:
+        out = [{**d, k: j} for d in out for j in range(cnt[k] + 1)]
+    return out
+
+
+def prop_Q(a, m):
+    """Proposition 5.12 with S nonempty. prop_510_for depends on S and I only through
+    the multisets of parts they select, so one representative per multiset suffices."""
+    alpha = (m - 1) // 2
+    cnt = defaultdict(int)
+    for x in a:
+        cnt[x] += 1
+    for take in _multisets(cnt):
+        wS = sum(k * v for k, v in take.items())
+        if wS == 0 or wS > alpha - 1:
+            continue
+        rest = []
+        for k in sorted(cnt, reverse=True):
+            rest += [k] * (cnt[k] - take[k])
+        ccnt = defaultdict(int)
+        for x in rest:
+            ccnt[x] += 1
+        for itake in _multisets(ccnt):
+            I, used = [], defaultdict(int)
+            for i, x in enumerate(rest):
+                if used[x] < itake[x]:
+                    I.append(i)
+                    used[x] += 1
+            if prop_510_for(rest, alpha - wS, tuple(I)):
+                return True
+    return False
+
+
 def classify(a, m):
     if earlier(a, m):
         return "E"
@@ -103,12 +143,14 @@ def classify(a, m):
         return "T"
     if prop_510(a, m):
         return "P"
+    if prop_Q(a, m):
+        return "Q"
     return "O"
 
 
 max_m = int(sys.argv[1]) if len(sys.argv) > 1 else 15
 
-print("Census by order p^m and rank (rank 7 means rank >= 7); counts E/T/P/O")
+print("Census by order p^m and rank (rank 7 means rank >= 7); counts E/T/P/Q/O")
 wedge = defaultdict(lambda: defaultdict(int))  # rank <= 6: (s, m) -> class counts
 for m in range(3, max_m + 1, 2):
     tally = defaultdict(lambda: defaultdict(int))
@@ -118,21 +160,22 @@ for m in range(3, max_m + 1, 2):
             continue  # elementary abelian: Paley
         cls = classify(a, m)
         tally[min(len(a), 7)][cls] += 1
-        if cls in "PO":
+        if cls in "PQO":
             lists[cls].append(a)
         if len(a) <= 6:
             wedge[(a[0], m)][cls] += 1
     row = "  ".join(
-        f"r{k}:" + "/".join(str(tally[k][c]) for c in "ETPO") for k in sorted(tally))
+        f"r{k}:" + "/".join(str(tally[k][c]) for c in "ETPQO") for k in sorted(tally))
     print(f"m={m:2d}  {row}")
     print(f"      Prop 5.10 only: {lists['P']}")
+    print(f"      Prop 5.12 only: {lists['Q']}")
     print(f"      open: {lists['O']}")
 
 print()
-print("Rank <= 6, by exponent p^s and order p^m: E/T/P/O counts ('-' = no group)")
+print("Rank <= 6, by exponent p^s and order p^m: E/T/P/Q/O counts ('-' = no group)")
 for m in range(7, max_m + 1, 2):
     cells = []
     for s in range(2, (max_m + 1) // 4 + 2):
         d = wedge.get((s, m))
-        cells.append(f"s={s}:" + ("-" if not d else "/".join(str(d[c]) for c in "ETPO")))
+        cells.append(f"s={s}:" + ("-" if not d else "/".join(str(d[c]) for c in "ETPQO")))
     print(f"m={m:2d}  " + "  ".join(cells))

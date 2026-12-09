@@ -56,3 +56,15 @@ New items seen: Feng, Kang and Schmidt, arXiv 2612.09665 (2026-12-06), and Köls
 Verdicts: statements 1 to 6 NO-SOURCE-FOUND-IN-SCOPE; nothing settles $C_{p^3}^2\times C_{p^2}^2\times C_p$ or $C_{p^3}^2\times C_{p^2}\times C_p^3$. Gaps: index searches only (full texts of the new papers and of the Egan citers not read); Weng and Y. Q. Chen gave no clean author-level negative; Semantic Scholar, Google Scholar, MathSciNet and zbMATH NOT PERFORMED.
 
 The agent flagged that the release repository appeared in its (authenticated) GitHub search. The coordinator checked: visibility PRIVATE, and unauthenticated API and web requests return 404.
+
+## Rescan for version 0.2.0 (Sonnet, high; 2026-12-09, about 13:54 to 14:15 UTC)
+
+Full report: release-03-prior-art.md (saved by the coordinator from the agent's hand-back; raw logs stayed in the private workspace).
+
+Statements searched: (1) any exclusion of $C_{p^2}^4\times C_p$, $C_{p^2}^k\times C_p$, $C_{p^s}^4\times C_p$ or $C_{p^3}^2\times C_{p^2}^2\times C_p$, and any statement that rank five (or at most five or six) forces an elementary abelian group (Theorems 5 and 6, Corollaries 3 and 4); (2) any restriction, quotient or projection form of a polynomial or Euler-criterion congruence argument for skew Hadamard or Paley-type difference sets (Proposition 5.12); (3) any work since 8 December 2026 that cites, follows or reproduces version 0.1.0.
+
+Controls: `gh search repos skew-hadamard-difference-sets-small-rank` hit this repository; `gh search code CirculantHadamard --owner openai` hit `openai/math`. A code-search control on this repository's own files returned nothing (not yet indexed), so code-search negatives for reproductions of version 0.1.0 are weak.
+
+Searched: GitHub repositories (about 20 queries), code (about 20) and commits; Zenodo API; arXiv API and listings; aiXiv and Hexagon (server-rendered search); OpenAlex, including citers of the version 0.1.0 record (none) and of Chen–Xiang–Sehgal; Semantic Scholar (Garcia and Salazar-Lazaro citer queries NOT PERFORMED, HTTP 429; OpenAlex covers both); general web search. Opened, among others: `eb1386/mathproofs` (Lean, 2026-12-01 and 12-02: Garcia's exponent bound for general groups and the p-group reduction; nothing on rank) and `6/clank-lab` (ordinary (243,121,60) difference sets in $C_3\times C_9\times C_9$).
+
+Verdicts: statements 1 to 3 NO-SOURCE-FOUND-IN-SCOPE. Gaps: index and metadata searches only; full texts of the Chen–Xiang–Sehgal citers not read; aiXiv and Hexagon indexes lag; Google Scholar, MathSciNet and zbMATH NOT PERFORMED.
