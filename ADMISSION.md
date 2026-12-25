@@ -24,6 +24,8 @@ The GitHub zipball, downloaded twice, and the Zenodo file are 699319 bytes each.
 
 The author approved the release notes, the tag and release, and the admission records, and gave the admission verdict on 9 December 2026.
 
+Hexagon deposit: [hexagon:2612.07918v1](https://hexagonmath.org/abs/2612.07918), 25 December 2026, CC BY 4.0, subject math.CO with cross-lists math.GR and math.NT. Hexagon compiled it from the uploaded `main.tex`, which is identical to `paper/main.tex` from this commit on. It adds to the source at commit `4ba94f8` the title-page line "First public release and DOI: 8 December 2026 (version 0.1.0)" and the section "Release history", which record when the work first became public; the mathematics is unchanged. Hexagon's source download is byte-identical to the upload, and its text is identical to the living PDF apart from Hexagon's identifier stamp.
+
 ## Version 0.1.0
 
 **Verdict: ADMITTED.** Version 0.1.0, 8 December 2026 (Chicago). Jeffery Kline. Prepared under the [public research standard](https://jeff-kline.github.io/posts/research-program/index.html).

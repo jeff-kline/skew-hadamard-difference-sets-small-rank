@@ -88,8 +88,10 @@ Chen, Xiang and Sehgal's exponent bound already shows that an abelian $p$-group 
 
 Run `make paper` to rebuild the paper and `make verify PY=/path/to/python` (Python 3 with NumPy) to rerun every script in `code/checks.tsv` and compare its output with `evidence/`. AI assisted the derivations, checks and exposition under the author's direction. The checks are process-separated AI reviews, not peer review.
 
-The repository is licensed under GPL-3.0-only.
+The repository is licensed under GPL-3.0-only. The paper itself (`paper/main.tex` and `paper/main.pdf`) is also available under CC BY 4.0.
 
 ## Citation
 
 Jeffery Kline, *Skew Hadamard difference sets in abelian groups of small rank*, version 0.2.0, [doi:10.5281/zenodo.25017372](https://doi.org/10.5281/zenodo.25017372). Version 0.1.0: [doi:10.5281/zenodo.24973196](https://doi.org/10.5281/zenodo.24973196). See the [citation metadata](CITATION.cff) and [correction policy](CORRECTIONS.md).
+
+The paper is also deposited on Hexagon as [hexagon:2612.07918](https://hexagonmath.org/abs/2612.07918) under CC BY 4.0. Hexagon does not assign DOIs, so please cite the version DOI.
